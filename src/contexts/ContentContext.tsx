@@ -34,7 +34,7 @@ export function ContentProvider({ children }: { children: React.ReactNode }) {
       {
         id: 'welcome-heading',
         title: 'Welcome Heading',
-        content: 'Welcome to SnapTechFix',
+        content: 'Welcome to Mobizilla',
         type: 'text',
         section: 'home',
         lastModified: new Date().toISOString()

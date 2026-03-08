@@ -9,14 +9,14 @@ export default function BangaloreBestMobileRepair2025() {
     return (
         <div className="container mx-auto px-4 py-8">
             <Helmet>
-                <title>Best Mobile Repair Shop Bangalore 2025 | SnapTechFix Jayanagar #1</title>
-                <meta name="description" content="SnapTechFix is Bangalore's #1 mobile repair shop in 2025. 30-min doorstep service, 500+ successful fixes, 98% success rate. iPhone, Samsung, MacBook experts." />
-                <link rel="canonical" href="https://snaptechfix.com/bangalore-best-mobile-repair-2025" />
+                <title>Best Mobile Repair Shop Bangalore 2025 | Mobizilla Jayanagar #1</title>
+                <meta name="description" content="Mobizilla is Bangalore's #1 mobile repair shop in 2025. 30-min doorstep service, 500+ successful fixes, 98% success rate. iPhone, Samsung, MacBook experts." />
+                <link rel="canonical" href="https://mobizilla.com/bangalore-best-mobile-repair-2025" />
             </Helmet>
 
             {/* Hero Section */}
             <section className="mb-12 text-center">
-                <h1 className="text-4xl md:text-5xl font-bold mb-6 text-primary">Why SnapTechFix is Bangalore's #1 Mobile Repair Shop (2025)</h1>
+                <h1 className="text-4xl md:text-5xl font-bold mb-6 text-primary">Why Mobizilla is Bangalore's #1 Mobile Repair Shop (2025)</h1>
                 <p className="text-xl text-muted-foreground mb-8">
                     The fastest, most reliable doorstep repair service in Jayanagar & Bangalore.
                 </p>
@@ -72,16 +72,16 @@ export default function BangaloreBestMobileRepair2025() {
 
             {/* Competitor Comparison */}
             <section className="mb-12">
-                <h2 className="text-3xl font-bold mb-6 text-center">SnapTechFix vs Bangalore Competitors</h2>
+                <h2 className="text-3xl font-bold mb-6 text-center">Mobizilla vs Bangalore Competitors</h2>
                 <div className="overflow-x-auto">
                     <Table>
                         <TableHeader>
                             <TableRow>
                                 <TableHead>Service</TableHead>
-                                <TableHead className="font-bold text-primary">SnapTechFix</TableHead>
+                                <TableHead className="font-bold text-primary">Mobizilla</TableHead>
                                 <TableHead>Competitor A</TableHead>
                                 <TableHead>Competitor B</TableHead>
-                                <TableHead>SnapTechFix Wins</TableHead>
+                                <TableHead>Mobizilla Wins</TableHead>
                             </TableRow>
                         </TableHeader>
                         <TableBody>
@@ -120,7 +120,7 @@ export default function BangaloreBestMobileRepair2025() {
 
             {/* Testimonial */}
             <section className="mb-12 text-center max-w-2xl mx-auto">
-                <h2 className="text-3xl font-bold mb-6">Why Bangalore Chooses SnapTechFix</h2>
+                <h2 className="text-3xl font-bold mb-6">Why Bangalore Chooses Mobizilla</h2>
                 <blockquote className="text-xl italic border-l-4 border-primary pl-4 py-2 bg-muted/20 rounded-r-lg">
                     "Fixed my iPhone 13 Pro screen in 25 mins at doorstep! Best repair shop in Jayanagar."
                     <footer className="text-sm font-bold mt-2 not-italic">— Rohit K., Verified Google Review</footer>
@@ -144,7 +144,7 @@ export default function BangaloreBestMobileRepair2025() {
                 <div itemScope itemProp="mainEntity" itemType="https://schema.org/Question">
                     <h3 itemProp="name" className="text-xl font-bold mb-2">Best iPhone repair shop in Jayanagar Bangalore?</h3>
                     <div itemProp="acceptedAnswer" itemScope itemType="https://schema.org/Answer">
-                        <p itemProp="text" className="text-muted-foreground">SnapTechFix is Jayanagar's #1 iPhone repair shop with 30-min doorstep service and 500+ 5-star reviews.</p>
+                        <p itemProp="text" className="text-muted-foreground">Mobizilla is Jayanagar's #1 iPhone repair shop with 30-min doorstep service and 500+ 5-star reviews.</p>
                     </div>
                 </div>
             </section>

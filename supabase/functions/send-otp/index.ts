@@ -29,8 +29,8 @@ serve(async (req) => {
 
     // Generate OTP message based on type
     const message = type === 'repair'
-      ? `🔧 Your SnapTechFix Repair OTP is: ${otp}. Valid for 5 minutes. Do not share this code.`
-      : `💰 Your SnapTechFix BuyBack OTP: ${otp}. Valid for 5 minutes.`
+      ? `🔧 Your Mobizilla Repair OTP is: ${otp}. Valid for 5 minutes. Do not share this code.`
+      : `💰 Your Mobizilla BuyBack OTP: ${otp}. Valid for 5 minutes.`
 
     console.log('📤 Sending SMS to:', phone_number)
     console.log('📝 Message:', message)

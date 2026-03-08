@@ -1,4 +1,4 @@
-const CACHE_NAME = 'snaptechfix-cache-v1';
+const CACHE_NAME = 'mobizilla-cache-v1';
 const urlsToCache = [
   '/',
   '/index.html',

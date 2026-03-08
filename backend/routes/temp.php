@@ -5,7 +5,7 @@ use App\Models\User;
 use Illuminate\Support\Facades\Hash;
 
 Route::get('/temp/update-admin-pass', function() {
-    $user = User::where('email', 'admin@snaptechfix.com')->first();
+    $user = User::where('email', 'admin@mobizilla.com')->first();
     
     if (!$user) {
         return response()->json(['error' => 'Admin user not found'], 404);

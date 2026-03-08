@@ -12,9 +12,9 @@ export async function initializeFirebaseData() {
       heroTitle: 'Your One-Stop Solution for Mobile Repairs & Buyback',
       heroSubtitle: 'Expert technicians, genuine parts, and hassle-free service for all your device needs.',
       contactPhone: '+91 7483517447',
-      contactEmail: 'support@snaptechfix.com',
+      contactEmail: 'support@mobizilla.com',
       contactAddress: 'Bangalore, Karnataka, India',
-      aboutUs: 'SnapTechFix is your trusted partner for all device repair needs. With years of experience and certified technicians, we provide quality service you can rely on.',
+      aboutUs: 'Mobizilla is your trusted partner for all device repair needs. With years of experience and certified technicians, we provide quality service you can rely on.',
       servicesDescription: 'From professional repairs to technical training, we provide comprehensive solutions for all your mobile device needs with expert care and quality guarantee.'
     }
 
@@ -23,9 +23,9 @@ export async function initializeFirebaseData() {
     console.log('✅ Editable content saved to Supabase')
 
     const defaultSettings = {
-      siteTitle: 'SnapTechFix - Professional Device Repair & Services',
+      siteTitle: 'Mobizilla - Professional Device Repair & Services',
       contactPhone: '+91 7483517447',
-      contactEmail: 'support@snaptechfix.com',
+      contactEmail: 'support@mobizilla.com',
       contactAddress: 'Bangalore, Karnataka, India'
     }
 
@@ -58,7 +58,7 @@ export async function initializeFirebaseData() {
       {
         id: 'contact-email',
         title: 'Contact Email',
-        content: 'support@snaptechfix.com',
+        content: 'support@mobizilla.com',
         type: 'text' as const,
         section: 'contact' as const
       },
@@ -72,7 +72,7 @@ export async function initializeFirebaseData() {
       {
         id: 'about-us-description',
         title: 'About Us Description',
-        content: 'SnapTechFix is your trusted partner for all device repair needs. With years of experience and certified technicians, we provide quality service you can rely on.',
+        content: 'Mobizilla is your trusted partner for all device repair needs. With years of experience and certified technicians, we provide quality service you can rely on.',
         type: 'text' as const,
         section: 'about' as const
       },

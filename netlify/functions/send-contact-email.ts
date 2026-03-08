@@ -25,7 +25,7 @@ export const handler: Handler = async (event) => {
       port: parseInt(process.env.SMTP_PORT || '587'),
       secure: false,
       auth: {
-        user: process.env.SMTP_USER || 'support@snaptechfix.com',
+        user: process.env.SMTP_USER || 'support@mobizilla.com',
         pass: process.env.SMTP_PASS
       },
       tls: {
@@ -33,11 +33,11 @@ export const handler: Handler = async (event) => {
       }
     });
 
-    const fromEmail = process.env.FROM_EMAIL || process.env.SMTP_USER || 'support@snaptechfix.com';
-    const adminEmail = to || process.env.ADMIN_EMAIL || 'snaptechfixindia@gmail.com';
+    const fromEmail = process.env.FROM_EMAIL || process.env.SMTP_USER || 'support@mobizilla.com';
+    const adminEmail = to || process.env.ADMIN_EMAIL || 'mobizillaindia@gmail.com';
 
     const mailOptions = {
-      from: `"SnapTechFix Contact Form" <${fromEmail}>`,
+      from: `"Mobizilla Contact Form" <${fromEmail}>`,
       to: adminEmail,
       replyTo: customerEmail,
       subject: `📬 New Contact Form - ${service}`,

@@ -118,7 +118,7 @@ export default function RepairBuybackForm({ selectedDevice, serviceType: initial
   ];
   
   // Auto-save form data to localStorage
-  const FORM_STORAGE_KEY = 'snaptechfix_form_draft';
+  const FORM_STORAGE_KEY = 'mobizilla_form_draft';
   
   // Load saved form data on mount
   useEffect(() => {

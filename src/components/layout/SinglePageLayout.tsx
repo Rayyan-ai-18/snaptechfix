@@ -903,7 +903,7 @@ function App() {
                       <div className="text-4xl mb-4">✅</div>
                       <h2 className="text-xl font-semibold mb-2">Booking Confirmed!</h2>
                       <p className="text-muted-foreground mb-2">
-                        Thank you for choosing SnapTechFix. SMS and email notifications have been sent.
+                        Thank you for choosing Mobizilla. SMS and email notifications have been sent.
                       </p>
                       <div className="bg-blue-50 p-3 rounded-lg mb-4">
                         <p className="text-sm text-blue-900 font-medium">📱 SMS sent to your phone number</p>

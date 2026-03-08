@@ -22,7 +22,7 @@ export default function AdminProducts() {
   return (
     <div className="container mx-auto px-4 py-6">
       <Helmet>
-        <title>Products — Admin | SnapTechFix</title>
+        <title>Products — Admin | Mobizilla</title>
         <meta name="robots" content="noindex" />
       </Helmet>
 

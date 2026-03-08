@@ -46,15 +46,15 @@ export default function Index() {
   return (
     <div>
       <Helmet>
-        <title>SnapTechFix - #1 Mobile, iPhone, MacBook Repair Jayanagar Bangalore | 30 Min Doorstep</title>
+        <title>Mobizilla - #1 Mobile, iPhone, MacBook Repair Jayanagar Bangalore | 30 Min Doorstep</title>
         <meta name="description" content="Bangalore's fastest mobile repair shop in Jayanagar 4th Block. iPhone screen replacement, MacBook fixes, laptop repair - 30 min doorstep service, 98% success rate, 500+ 5★ reviews. Call +91 74835 17447" />
-        <meta name="keywords" content="mobile repair, buy phone, sell phone, phone parts, Karnataka, SnapTechFix, iPhone repair Bangalore, MacBook repair Jayanagar" />
+        <meta name="keywords" content="mobile repair, buy phone, sell phone, phone parts, Karnataka, Mobizilla, iPhone repair Bangalore, MacBook repair Jayanagar" />
         <meta name="robots" content="index, follow" />
-        <meta property="og:title" content="SnapTechFix - #1 Mobile, iPhone, MacBook Repair Jayanagar Bangalore" />
+        <meta property="og:title" content="Mobizilla - #1 Mobile, iPhone, MacBook Repair Jayanagar Bangalore" />
         <meta property="og:description" content="Bangalore's fastest mobile repair shop in Jayanagar 4th Block. iPhone screen replacement, MacBook fixes, laptop repair - 30 min doorstep service." />
         <meta property="og:image" content="/images/Screenshot 2025-09-09 002840.png" />
-        <meta property="og:url" content="https://snaptechfix.com" />
-        <link rel="canonical" href="https://snaptechfix.com" />
+        <meta property="og:url" content="https://mobizilla.com" />
+        <link rel="canonical" href="https://mobizilla.com" />
       </Helmet>
 
       {/* Hero */}
@@ -62,7 +62,7 @@ export default function Index() {
         <div className="absolute inset-0" style={{ background: "var(--gradient-hero)" }} />
         <div className="container mx-auto px-4 py-16 grid gap-8 md:grid-cols-2 items-center">
           <div>
-            <h1 className="text-4xl md:text-5xl font-extrabold leading-tight">SnapTechFix: Bangalore's #1 Mobile & Laptop Repair - Jayanagar</h1>
+            <h1 className="text-4xl md:text-5xl font-extrabold leading-tight">Mobizilla: Bangalore's #1 Mobile & Laptop Repair - Jayanagar</h1>
             <h2 className="mt-4 text-xl md:text-2xl font-semibold text-muted-foreground">30-Min Doorstep Service | 500+ 5-Star Fixes | iPhone/MacBook Specialists</h2>
             <div className="mt-6 flex gap-3 flex-wrap">
               <a href="https://docs.google.com/forms/d/e/1FAIpQLSdH99rXhXqpxtzTmCgzMaFXwWUYOj6gqVoaebgBgY6T-E1R4g/viewform" target="_blank" rel="noopener noreferrer">
@@ -145,7 +145,7 @@ export default function Index() {
       <section className="relative py-16 bg-gradient-to-br from-blue-50 via-white to-purple-50">
         <div className="container mx-auto px-4">
           <header className="mb-10 text-center">
-            <h2 className="text-3xl md:text-4xl font-bold mb-2">Why Choose <span className='text-primary'>SnapTechFix?</span></h2>
+            <h2 className="text-3xl md:text-4xl font-bold mb-2">Why Choose <span className='text-primary'>Mobizilla?</span></h2>
             <p className="text-lg text-muted-foreground">Experience the difference with our modern approach to mobile care.</p>
           </header>
           <div className="grid md:grid-cols-4 gap-8">

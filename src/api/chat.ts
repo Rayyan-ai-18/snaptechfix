@@ -15,15 +15,15 @@ export async function POST(req: Request) {
         headers: {
           'Content-Type': 'application/json',
           'Authorization': `Bearer ${import.meta.env.VITE_OPENROUTER_API_KEY}`,
-          'HTTP-Referer': 'https://snaptechfix.com',
-          'X-Title': 'SnapTechFix',
+          'HTTP-Referer': 'https://mobizilla.com',
+          'X-Title': 'Mobizilla',
         },
         body: JSON.stringify({
           model: 'openai/gpt-4o',
           messages: [
             {
               role: 'system',
-              content: 'You are a helpful assistant for the SnapTechFix website. Only answer questions related to SnapTechFix, its services, products, and support. If asked about other topics, politely redirect to SnapTechFix-related help.'
+              content: 'You are a helpful assistant for the Mobizilla website. Only answer questions related to Mobizilla, its services, products, and support. If asked about other topics, politely redirect to Mobizilla-related help.'
             },
             ...messages
           ],

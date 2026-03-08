@@ -6,7 +6,7 @@ import { MapPin, Phone, Mail, Instagram, Facebook, MessageSquare, Youtube } from
 export default function Footer() {
   // Get content from CMS - Connected to Supabase
   const contactAddress = useContentItem('contact-address', 'Bangalore, Karnataka, India');
-  const contactEmail = useContentItem('contact-email', 'support@snaptechfix.com');
+  const contactEmail = useContentItem('contact-email', 'support@mobizilla.com');
   const contactPhone = useContentItem('contact-phone', '+91 7483517447');
   const footerDescription = useContentItem('footer-description', 'Your trusted partner for all mobile device needs. Expert repairs, fair buyback prices, and quality service.');
 
@@ -31,11 +31,11 @@ export default function Footer() {
         <div className="min-w-0">
           <h4 className="font-semibold mb-2 text-primary">Contact Us (NAP)</h4>
           <div className="nap-footer text-sm text-muted-foreground leading-relaxed">
-            <strong className="text-foreground">Snap Tech Fix</strong><br />
+            <strong className="text-foreground">Mobizilla</strong><br />
             Shop No. XX, 86/1, 4th Block, Jayanagar,<br />
             Bengaluru, Karnataka 560011<br />
-            📞 +91 74835 17447 | 📧 info@snaptechfix.com<br />
-            <a href="https://snaptechfix.com" className="hover:text-primary underline">snaptechfix.com</a>
+            📞 +91 74835 17447 | 📧 info@mobizilla.com<br />
+            <a href="https://mobizilla.com" className="hover:text-primary underline">mobizilla.com</a>
           </div>
 
           {/* Social Media Icons */}
@@ -43,7 +43,7 @@ export default function Footer() {
             <h5 className="font-medium mb-2 text-primary">Follow Us</h5>
             <div className="flex items-center gap-4">
               <a
-                href="https://www.instagram.com/snaptechfixindia/"
+                href="https://www.instagram.com/mobizillaindia/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:opacity-80 transition-opacity"
@@ -52,7 +52,7 @@ export default function Footer() {
                 <img src="/images/instagram.avif" alt="Instagram" className="w-8 h-8 object-contain" />
               </a>
               <a
-                href="https://www.facebook.com/snaptechfix/"
+                href="https://www.facebook.com/mobizilla/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:opacity-80 transition-opacity"
@@ -70,7 +70,7 @@ export default function Footer() {
                 <img src="/images/whatsapp.webp" alt="WhatsApp" className="w-8 h-8 object-contain" />
               </a>
               <a
-                href="https://www.youtube.com/@SnapTechFixIndia/shorts"
+                href="https://www.youtube.com/@MobizillaIndia/shorts"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:opacity-80 transition-opacity flex items-center"
@@ -82,7 +82,7 @@ export default function Footer() {
           </div>
         </div>
       </div>
-      <div className="py-4 text-center text-xs text-muted-foreground">© {new Date().getFullYear()} SnapTechFix. All rights reserved.</div>
+      <div className="py-4 text-center text-xs text-muted-foreground">© {new Date().getFullYear()} Mobizilla. All rights reserved.</div>
     </footer>
   );
 }

@@ -9,7 +9,7 @@ export default function MacBookRepairBangalore() {
             <Helmet>
                 <title>MacBook Repair Bangalore - Keyboard, Screen, Logic Board Experts</title>
                 <meta name="description" content="Expert MacBook repair in Bangalore. Logic board repair, keyboard replacement, screen fix. Certified technicians in Jayanagar." />
-                <link rel="canonical" href="https://snaptechfix.com/macbook-repair-bangalore" />
+                <link rel="canonical" href="https://mobizilla.com/macbook-repair-bangalore" />
             </Helmet>
 
             <section className="mb-12 text-center">

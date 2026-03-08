@@ -21,7 +21,7 @@ class FixAdminLogin extends Command
 
         // Create or update admin user
         $admin = User::updateOrCreate(
-            ['email' => 'admin@snaptechfix.com'],
+            ['email' => 'admin@mobizilla.com'],
             [
                 'name' => 'Admin User',
                 'password' => Hash::make('admin123'),
@@ -45,7 +45,7 @@ class FixAdminLogin extends Command
         }
 
         $this->info('Admin login has been fixed!');
-        $this->line('Email: admin@snaptechfix.com');
+        $this->line('Email: admin@mobizilla.com');
         $this->line('Password: admin123');
         $this->line('Make sure to change this password after logging in!');
 

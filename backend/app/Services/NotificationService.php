@@ -29,7 +29,7 @@ class NotificationService
     public function sendRepairBookingSMS($phoneNumber, $bookingCode, $trackingUrl)
     {
         try {
-            $message = "✅ Your SnapTechFix repair order #{$bookingCode} has been placed successfully! Track your repair status here: {$trackingUrl}";
+            $message = "✅ Your Mobizilla repair order #{$bookingCode} has been placed successfully! Track your repair status here: {$trackingUrl}";
             
             $this->twilioClient->messages->create(
                 $phoneNumber,
@@ -113,13 +113,13 @@ class NotificationService
         <body>
             <div class='container'>
                 <div class='header'>
-                    <h1>🔧 SnapTechFix</h1>
+                    <h1>🔧 Mobizilla</h1>
                     <p>Your trusted device repair partner</p>
                 </div>
                 
                 <div class='content'>
                     <h2>Hi {$customerName},</h2>
-                    <p>Thank you for choosing SnapTechFix! Your repair order has been successfully placed.</p>
+                    <p>Thank you for choosing Mobizilla! Your repair order has been successfully placed.</p>
                     
                     <div class='booking-info'>
                         <h3>📋 Order Details</h3>
@@ -141,8 +141,8 @@ class NotificationService
                     </div>
                     
                     <div class='footer'>
-                        <p>Need help? Contact us at support@snaptechfix.com or +91-XXXXXXXXXX</p>
-                        <p>&copy; 2024 SnapTechFix. All rights reserved.</p>
+                        <p>Need help? Contact us at support@mobizilla.com or +91-XXXXXXXXXX</p>
+                        <p>&copy; 2024 Mobizilla. All rights reserved.</p>
                     </div>
                 </div>
             </div>

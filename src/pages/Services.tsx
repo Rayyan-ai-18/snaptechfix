@@ -2,14 +2,14 @@ import { Helmet } from 'react-helmet-async';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
-import { 
-  Wrench, 
-  Shield, 
-  Clock, 
-  Zap, 
-  Smartphone, 
-  Tablet, 
-  Laptop, 
+import {
+  Wrench,
+  Shield,
+  Clock,
+  Zap,
+  Smartphone,
+  Tablet,
+  Laptop,
   DollarSign,
   GraduationCap,
   Camera,
@@ -80,7 +80,7 @@ const services = [
     pricing: 'Course packages available',
     warranty: 'Skill certification provided',
     link: '/training',
-    status: 'coming_soon'
+    status: 'available'
   },
   {
     id: 'store',
@@ -131,13 +131,13 @@ export default function Services() {
   const pageTitle = useContentItem('services-page-title', 'Our Services');
   const pageSubtitle = useContentItem('services-page-subtitle', 'From professional repairs to technical training, we provide comprehensive solutions for all your mobile device needs with expert care and quality guarantee.');
   const contactPhone = useContentItem('contact-phone', '+91 7483517447');
-  const contactEmail = useContentItem('contact-email', 'snaptechfixindia@gmail.com');
+  const contactEmail = useContentItem('contact-email', 'mobizillaindia@gmail.com');
 
   return (
     <div className="min-h-screen py-20">
       <Helmet>
-        <title>Our Services - Professional Device Solutions | SnapTechFix</title>
-        <meta name="description" content="Complete range of mobile device services including repair, buyback, training, and device sales at SnapTechFix. Professional, reliable, and affordable." />
+        <title>Our Services - Professional Device Solutions | Mobizilla</title>
+        <meta name="description" content="Complete range of mobile device services including repair, buyback, training, and device sales at Mobizilla. Professional, reliable, and affordable." />
       </Helmet>
 
       <div className="container mx-auto px-4">
@@ -147,7 +147,7 @@ export default function Services() {
           <p className="text-xl text-gray-600 max-w-3xl mx-auto mb-8">
             {pageSubtitle}
           </p>
-          
+
           {/* Trust Indicators */}
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto">
             {features.map((feature, index) => {
@@ -171,7 +171,7 @@ export default function Services() {
             const Icon = service.icon;
             // Provide specific fallbacks for each service type
             const getServiceFallbackTitle = (serviceId: string) => {
-              switch(serviceId) {
+              switch (serviceId) {
                 case 'repair': return 'Device Repair Services';
                 case 'buyback': return 'Device BuyBack Program';
                 case 'training': return 'Technical Training Courses';
@@ -179,9 +179,9 @@ export default function Services() {
                 default: return 'Professional Services';
               }
             };
-            
+
             const getServiceFallbackDescription = (serviceId: string) => {
-              switch(serviceId) {
+              switch (serviceId) {
                 case 'repair': return 'Professional repair services for all your devices with expert technicians and genuine parts.';
                 case 'buyback': return 'Get instant quotes and fair prices for your old devices with our hassle-free buyback service.';
                 case 'training': return 'Professional mobile repair training courses with hands-on experience and certification.';
@@ -189,10 +189,10 @@ export default function Services() {
                 default: return 'Professional services for all your mobile device needs.';
               }
             };
-            
+
             const serviceTitle = useContentItem(service.title, getServiceFallbackTitle(service.id));
             const serviceDescription = useContentItem(service.description, getServiceFallbackDescription(service.id));
-            
+
             return (
               <Card key={service.id} className="hover:shadow-lg transition-shadow">
                 <CardHeader>
@@ -216,7 +216,7 @@ export default function Services() {
                 </CardHeader>
                 <CardContent>
                   <p className="text-gray-600 mb-4">{serviceDescription}</p>
-                  
+
                   {/* Features */}
                   <div className="mb-4">
                     <h4 className="font-semibold mb-2">What We Offer:</h4>
@@ -229,7 +229,7 @@ export default function Services() {
                       ))}
                     </ul>
                   </div>
-                  
+
                   {/* Device Types */}
                   <div className="mb-4">
                     <h4 className="font-semibold mb-2">Device Types:</h4>
@@ -239,7 +239,7 @@ export default function Services() {
                       ))}
                     </div>
                   </div>
-                  
+
                   {/* Pricing & Warranty */}
                   <div className="grid grid-cols-2 gap-4 mb-4 text-sm">
                     <div>
@@ -251,11 +251,11 @@ export default function Services() {
                       <p className="text-gray-600">{service.warranty}</p>
                     </div>
                   </div>
-                  
+
                   {/* Action Button */}
                   <Link to={service.link}>
-                    <Button 
-                      className="w-full" 
+                    <Button
+                      className="w-full"
                       disabled={service.status === 'coming_soon'}
                     >
                       {service.status === 'available' ? 'Learn More' : 'Coming Soon'}
@@ -272,10 +272,10 @@ export default function Services() {
           <CardContent className="p-8 text-center">
             <h2 className="text-2xl font-bold mb-4">Need Help Choosing?</h2>
             <p className="text-gray-600 mb-6">
-              Our expert team is here to help you find the perfect solution for your device needs. 
+              Our expert team is here to help you find the perfect solution for your device needs.
               Contact us for personalized recommendations and quotes.
             </p>
-            
+
             <div className="grid md:grid-cols-3 gap-6 max-w-2xl mx-auto mb-6">
               <div className="flex items-center gap-3">
                 <Phone className="h-5 w-5 text-blue-600" />
@@ -299,7 +299,7 @@ export default function Services() {
                 </div>
               </div>
             </div>
-            
+
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link to="/contact">
                 <Button className="bg-blue-600 hover:bg-blue-700">

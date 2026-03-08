@@ -39,8 +39,8 @@ export default function Buy() {
   return (
     <div className="min-h-screen py-20">
       <Helmet>
-        <title>Buy Devices - Coming Soon | SnapTechFix</title>
-        <meta name="description" content="Premium devices and accessories coming soon to SnapTechFix store." />
+        <title>Buy Devices - Coming Soon | Mobizilla</title>
+        <meta name="description" content="Premium devices and accessories coming soon to Mobizilla store." />
       </Helmet>
 
       <div className="container mx-auto px-4">
@@ -52,7 +52,7 @@ export default function Buy() {
               <span className="text-sm font-medium">Coming Soon</span>
             </div>
             
-            <h1 className="text-4xl font-bold mb-4">SnapTechFix Store</h1>
+            <h1 className="text-4xl font-bold mb-4">Mobizilla Store</h1>
             <p className="text-xl text-gray-600 mb-8">
               Premium devices and accessories at unbeatable prices. 
               <br />We're building something amazing for you!

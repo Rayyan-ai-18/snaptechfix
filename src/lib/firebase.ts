@@ -7,9 +7,9 @@ import { getStorage } from 'firebase/storage';
 // Using environment variables for security
 const firebaseConfig = {
   apiKey: import.meta.env.VITE_FIREBASE_API_KEY || "AIzaSyDFyPLmRjRiGHBoFQsidtrvZ_PaDvj0b2Q",
-  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN || "snaptechfix-admin.firebaseapp.com",
-  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID || "snaptechfix-admin",
-  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET || "snaptechfix-admin.appspot.com",
+  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN || "mobizilla-admin.firebaseapp.com",
+  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID || "mobizilla-admin",
+  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET || "mobizilla-admin.appspot.com",
   messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID || "123456789012",
   appId: import.meta.env.VITE_FIREBASE_APP_ID || "1:123456789012:web:abcdef0123456789"
 };

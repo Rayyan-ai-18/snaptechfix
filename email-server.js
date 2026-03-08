@@ -57,11 +57,11 @@ app.post('/api/send-email', async (req, res) => {
     } = req.body;
 
     // Use customer email if provided, otherwise use admin email
-    const recipientEmail = customerEmail || to || process.env.ADMIN_EMAIL || 'snaptechfixindia@gmail.com';
-    const fromEmail = process.env.FROM_EMAIL || process.env.SMTP_USER || 'support@snaptechfix.com';
+    const recipientEmail = customerEmail || to || process.env.ADMIN_EMAIL || 'mobizillaindia@gmail.com';
+    const fromEmail = process.env.FROM_EMAIL || process.env.SMTP_USER || 'support@mobizilla.com';
 
     // Also send to admin
-    const adminEmail = process.env.ADMIN_EMAIL || 'snaptechfixindia@gmail.com';
+    const adminEmail = process.env.ADMIN_EMAIL || 'mobizillaindia@gmail.com';
     const recipients = recipientEmail === adminEmail ? adminEmail : `${recipientEmail}, ${adminEmail}`;
 
     // Parse description for service type
@@ -88,7 +88,7 @@ app.post('/api/send-email', async (req, res) => {
     }
 
     const mailOptions = {
-      from: `"SnapTechFix Support" <${fromEmail}>`,
+      from: `"Mobizilla Support" <${fromEmail}>`,
       to: recipients,
       subject: `${serviceIcon} ${serviceType} Request Confirmed - ${trackingCode}`,
       html: `
@@ -106,7 +106,7 @@ app.post('/api/send-email', async (req, res) => {
                   <!-- Header -->
                   <tr>
                     <td style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 40px 30px; text-align: center;">
-                      <h1 style="color: #ffffff; margin: 0; font-size: 32px;">${serviceIcon} SnapTechFix</h1>
+                      <h1 style="color: #ffffff; margin: 0; font-size: 32px;">${serviceIcon} Mobizilla</h1>
                       <p style="color: #ffffff; margin: 10px 0 0 0; font-size: 16px;">${serviceType} Request Confirmed!</p>
                     </td>
                   </tr>
@@ -196,7 +196,7 @@ app.post('/api/send-email', async (req, res) => {
                   <tr>
                     <td style="background-color: #333333; padding: 20px; text-align: center;">
                       <p style="color: #ffffff; margin: 0; font-size: 14px;">
-                        © 2025 SnapTechFix. Trusted device repair services.
+                        © 2025 Mobizilla. Trusted device repair services.
                       </p>
                       <p style="color: #999999; margin: 10px 0 0 0; font-size: 12px;">
                         This is an automated email. Please do not reply directly to this message.
@@ -225,7 +225,7 @@ Name: ${customerName}
 ${customerPhone ? `Phone: ${customerPhone}` : ''}
 ${customerEmail ? `Email: ${customerEmail}` : ''}
 
-Track your repair: https://snaptechfix.com/track/${trackingCode}
+Track your repair: https://mobizilla.com/track/${trackingCode}
 
 What's Next?
 - Our team will contact you within 24 hours
@@ -235,7 +235,7 @@ What's Next?
 
 Need help? Call us at +91 9731852323
 
-© 2025 SnapTechFix
+© 2025 Mobizilla
 `
     };
 
@@ -271,11 +271,11 @@ app.post('/api/send-contact-email', async (req, res) => {
       to
     } = req.body;
 
-    const fromEmail = process.env.FROM_EMAIL || process.env.SMTP_USER || 'support@snaptechfix.com';
-    const adminEmail = to || process.env.ADMIN_EMAIL || 'snaptechfixindia@gmail.com';
+    const fromEmail = process.env.FROM_EMAIL || process.env.SMTP_USER || 'support@mobizilla.com';
+    const adminEmail = to || process.env.ADMIN_EMAIL || 'mobizillaindia@gmail.com';
 
     const mailOptions = {
-      from: `"SnapTechFix Contact Form" <${fromEmail}>`,
+      from: `"Mobizilla Contact Form" <${fromEmail}>`,
       to: adminEmail,
       replyTo: customerEmail,
       subject: `📬 New Contact Form Submission - ${service}`,
@@ -294,7 +294,7 @@ app.post('/api/send-contact-email', async (req, res) => {
                   <!-- Header -->
                   <tr>
                     <td style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 40px 30px; text-align: center;">
-                      <h1 style="color: #ffffff; margin: 0; font-size: 32px;">📬 SnapTechFix</h1>
+                      <h1 style="color: #ffffff; margin: 0; font-size: 32px;">📬 Mobizilla</h1>
                       <p style="color: #ffffff; margin: 10px 0 0 0; font-size: 16px;">New Contact Form Submission</p>
                     </td>
                   </tr>
@@ -346,7 +346,7 @@ app.post('/api/send-contact-email', async (req, res) => {
                       </table>
                       
                       <p style="color: #999999; font-size: 12px; margin: 30px 0 0 0; text-align: center;">
-                        This email was sent from the SnapTechFix contact form at ${new Date().toLocaleString()}
+                        This email was sent from the Mobizilla contact form at ${new Date().toLocaleString()}
                       </p>
                     </td>
                   </tr>
@@ -355,7 +355,7 @@ app.post('/api/send-contact-email', async (req, res) => {
                   <tr>
                     <td style="background-color: #333333; padding: 20px; text-align: center;">
                       <p style="color: #ffffff; margin: 0; font-size: 14px;">
-                        © 2025 SnapTechFix. All rights reserved.
+                        © 2025 Mobizilla. All rights reserved.
                       </p>
                     </td>
                   </tr>
@@ -379,7 +379,7 @@ Message:
 ${message}
 
 ---
-This email was sent from the SnapTechFix contact form at ${new Date().toLocaleString()}
+This email was sent from the Mobizilla contact form at ${new Date().toLocaleString()}
       `
     };
 
@@ -406,7 +406,7 @@ This email was sent from the SnapTechFix contact form at ${new Date().toLocaleSt
 // Start server
 app.listen(PORT, () => {
   console.log(`\n📧 Email Server Ready on http://localhost:${PORT}`);
-  console.log(`📮 SMTP: ${process.env.SMTP_HOST || 'smtp.zoho.in'} | From: ${process.env.SMTP_USER || 'support@snaptechfix.com'}\n`);
+  console.log(`📮 SMTP: ${process.env.SMTP_HOST || 'smtp.zoho.in'} | From: ${process.env.SMTP_USER || 'support@mobizilla.com'}\n`);
 });
 
 export default app;

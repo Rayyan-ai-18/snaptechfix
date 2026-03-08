@@ -185,9 +185,9 @@ class ReliableOTPService
     private function generateMessage($otp, $type)
     {
         if ($type === 'repair') {
-            return "🔧 Your SnapTechFix Repair OTP is: {$otp}. Valid for 5 minutes. Do not share this code.";
+            return "🔧 Your Mobizilla Repair OTP is: {$otp}. Valid for 5 minutes. Do not share this code.";
         } else {
-            return "💰 Your SnapTechFix BuyBack OTP: {$otp}. Valid for 5 minutes. Do not share this code.";
+            return "💰 Your Mobizilla BuyBack OTP: {$otp}. Valid for 5 minutes. Do not share this code.";
         }
     }
 }

@@ -7,9 +7,9 @@ export default function IPhoneRepairJayanagar() {
     return (
         <div className="container mx-auto px-4 py-8">
             <Helmet>
-                <title>iPhone Repair Jayanagar Bangalore | Fastest Screen Replacement | SnapTechFix</title>
+                <title>iPhone Repair Jayanagar Bangalore | Fastest Screen Replacement | Mobizilla</title>
                 <meta name="description" content="Expert iPhone repair in Jayanagar, Bangalore. Screen replacement, battery fixes in 30 mins. Genuine parts for iPhone 13, 14, 15. Call now!" />
-                <link rel="canonical" href="https://snaptechfix.com/iphone-repair-jayanagar-bangalore" />
+                <link rel="canonical" href="https://mobizilla.com/iphone-repair-jayanagar-bangalore" />
             </Helmet>
 
             <section className="mb-12 text-center">
@@ -81,7 +81,7 @@ export default function IPhoneRepairJayanagar() {
 
             <section className="mb-12 grid md:grid-cols-2 gap-8 items-center">
                 <div>
-                    <h2 className="text-3xl font-bold mb-4">Why SnapTechFix for iPhone?</h2>
+                    <h2 className="text-3xl font-bold mb-4">Why Mobizilla for iPhone?</h2>
                     <ul className="space-y-3 list-disc pl-5">
                         <li><strong>Genuine Apple Parts:</strong> We use original quality displays for True Tone retention.</li>
                         <li><strong>FaceID Protection:</strong> Specialized technicians ensure FaceID works perfectly after repair.</li>

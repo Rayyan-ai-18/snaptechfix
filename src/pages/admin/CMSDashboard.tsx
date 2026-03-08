@@ -256,7 +256,7 @@ export default function AdminDashboard() {
   return (
     <div className="min-h-screen bg-gray-50">
       <Helmet>
-        <title>Admin Dashboard - Content Management | SnapTechFix</title>
+        <title>Admin Dashboard - Content Management | Mobizilla</title>
         <meta name="robots" content="noindex" />
       </Helmet>
 
@@ -265,7 +265,7 @@ export default function AdminDashboard() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center py-4">
             <div className="flex items-center gap-4">
-              <h1 className="text-xl font-bold text-gray-900">SnapTechFix CMS</h1>
+              <h1 className="text-xl font-bold text-gray-900">Mobizilla CMS</h1>
               <Badge className="bg-green-100 text-green-800">Admin Dashboard</Badge>
             </div>
             
@@ -682,7 +682,7 @@ export default function AdminDashboard() {
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   <div>
                     <Label htmlFor="site-title">Site Title</Label>
-                    <Input id="site-title" defaultValue="SnapTechFix - Professional Device Repair" />
+                    <Input id="site-title" defaultValue="Mobizilla - Professional Device Repair" />
                   </div>
                   <div>
                     <Label htmlFor="site-description">Site Description</Label>

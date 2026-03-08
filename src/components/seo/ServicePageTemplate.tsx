@@ -13,13 +13,13 @@ export default function ServicePageTemplate({ serviceName, priceStart, slug }: S
     return (
         <div className="container mx-auto px-4 py-8">
             <Helmet>
-                <title>{`${serviceName} Bangalore - ${priceStart} | SnapTechFix Jayanagar`}</title>
+                <title>{`${serviceName} Bangalore - ${priceStart} | Mobizilla Jayanagar`}</title>
                 <meta name="description" content={`Expert ${serviceName} in Jayanagar, Bangalore. 30-min doorstep service. ${serviceName} starting at ${priceStart}. Call +91 74835 17447`} />
-                <link rel="canonical" href={`https://snaptechfix.com/${slug}`} />
+                <link rel="canonical" href={`https://mobizilla.com/${slug}`} />
             </Helmet>
 
             <section className="mb-12 text-center">
-                <h1 className="text-3xl md:text-5xl font-bold mb-6 text-primary">{`${serviceName} Bangalore - ${priceStart} | SnapTechFix Jayanagar`}</h1>
+                <h1 className="text-3xl md:text-5xl font-bold mb-6 text-primary">{`${serviceName} Bangalore - ${priceStart} | Mobizilla Jayanagar`}</h1>
                 <h2 className="text-xl md:text-2xl text-muted-foreground mb-8">
                     {`30-Min Doorstep ${serviceName} in Jayanagar`}
                 </h2>
@@ -47,7 +47,7 @@ export default function ServicePageTemplate({ serviceName, priceStart, slug }: S
                 </div>
                 <div>
                     <p className="text-lg mb-4">
-                        SnapTechFix provides premium <strong>{serviceName}</strong> services in Jayanagar and across Bangalore.
+                        Mobizilla provides premium <strong>{serviceName}</strong> services in Jayanagar and across Bangalore.
                         We use high-quality parts and offer doorstep pickup and drop.
                     </p>
                     <ul className="list-disc pl-5 space-y-2">

@@ -4,8 +4,8 @@ export default function Gallery() {
   return (
     <div className="min-h-screen py-20">
       <Helmet>
-        <title>Gallery - SnapTechFix</title>
-        <meta name="description" content="View our repair work and facilities at SnapTechFix." />
+        <title>Gallery - Mobizilla</title>
+        <meta name="description" content="View our repair work and facilities at Mobizilla." />
       </Helmet>
 
       <div className="container mx-auto px-4">

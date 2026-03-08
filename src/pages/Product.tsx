@@ -57,7 +57,7 @@ export default function Product() {
   return (
     <div className="container mx-auto px-4 py-10">
       <Helmet>
-        <title>{product.name} — SnapTechFix</title>
+        <title>{product.name} — Mobizilla</title>
         <link rel="canonical" href={`/p/${product.slug}`} />
       </Helmet>
       <div className="grid lg:grid-cols-2 gap-8">

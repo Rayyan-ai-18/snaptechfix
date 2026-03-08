@@ -101,7 +101,7 @@ export default function AdminDashboard() {
   return (
     <div className="container mx-auto px-4 py-6">
       <Helmet>
-        <title>Dashboard — Admin | SnapTechFix</title>
+        <title>Dashboard — Admin | Mobizilla</title>
         <meta name="robots" content="noindex" />
       </Helmet>
 

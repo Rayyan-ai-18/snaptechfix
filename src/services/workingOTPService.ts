@@ -86,7 +86,7 @@ export class WorkingOTPService {
         body: new URLSearchParams({
           'authkey': '401234AFakeKeyABC', // Demo key - replace with real one
           'mobile': cleanPhone,
-          'message': `Your SnapTechFix OTP is ${otp}. Valid for 5 minutes.`,
+          'message': `Your Mobizilla OTP is ${otp}. Valid for 5 minutes.`,
           'sender': 'SNAPTE',
           'otp': otp,
           'otp_length': '4'
@@ -166,7 +166,7 @@ export class WorkingOTPService {
 
     try {
       // Using CallMeBot API for WhatsApp (free tier)
-      const message = `🔧 SnapTechFix OTP: ${otp}. Valid for 5 minutes. Do not share.`;
+      const message = `🔧 Mobizilla OTP: ${otp}. Valid for 5 minutes. Do not share.`;
 
       const response = await fetch(`https://api.callmebot.com/whatsapp.php?phone=${cleanPhone}&text=${encodeURIComponent(message)}&apikey=demo`, {
         method: 'GET'
@@ -202,7 +202,7 @@ export class WorkingOTPService {
           'Content-Type': 'application/json',
         },
         body: JSON.stringify({
-          subject: `SnapTechFix OTP for ${phoneNumber}`,
+          subject: `Mobizilla OTP for ${phoneNumber}`,
           message: `Your OTP is: ${otp}\nPhone: ${phoneNumber}\nType: ${type}\nValid for 5 minutes.`
         })
       });
@@ -231,7 +231,7 @@ export class WorkingOTPService {
 
     // Create a prominent display in the console
     console.clear();
-    console.log(`%c🎯 SNAPTECHFIX OTP READY!`, 'color: #00ff00; font-size: 20px; font-weight: bold;');
+    console.log(`%c🎯 MOBIZILLA OTP READY!`, 'color: #00ff00; font-size: 20px; font-weight: bold;');
     console.log(`%c📱 Phone: ${phoneNumber}`, 'color: #00bfff; font-size: 16px;');
     console.log(`%c🔢 OTP: ${otp}`, 'color: #ff6b35; font-size: 18px; font-weight: bold;');
     console.log(`%c💬 Message: ${message}`, 'color: #33cc33; font-size: 14px;');
@@ -457,9 +457,9 @@ export class WorkingOTPService {
    */
   private generateMessage(otp: string, type: string): string {
     if (type === 'repair') {
-      return `🔧 Your SnapTechFix Repair OTP is: ${otp}. Valid for 5 minutes. Do not share this code.`;
+      return `🔧 Your Mobizilla Repair OTP is: ${otp}. Valid for 5 minutes. Do not share this code.`;
     } else {
-      return `💰 Your SnapTechFix BuyBack OTP: ${otp}. Valid for 5 minutes. Do not share this code.`;
+      return `💰 Your Mobizilla BuyBack OTP: ${otp}. Valid for 5 minutes. Do not share this code.`;
     }
   }
 

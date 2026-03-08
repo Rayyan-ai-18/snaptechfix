@@ -58,7 +58,7 @@ export default function Logo({
     <div className={`relative ${className}`}>
       <img
         src="/images/logo.png"
-        alt="SnapTechFix Logo"
+        alt="Mobizilla Logo"
         className={`${config.image} w-auto object-contain`}
         loading="lazy"
       />
@@ -103,7 +103,7 @@ export const LogoImage = ({ size = 'md', className = '' }: { size?: 'sm' | 'md' 
   return (
     <img
       src="/images/logo.png"
-      alt="SnapTechFix Logo"
+      alt="Mobizilla Logo"
       className={`${sizeConfig[size]} w-auto object-contain ${className}`}
       loading="lazy"
     />

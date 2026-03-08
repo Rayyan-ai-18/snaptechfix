@@ -55,8 +55,8 @@ const knowledgeBase: ChatbotKnowledge = {
     response: "🕒 **Store Hours**: We're open Monday-Saturday, 9:00 AM - 8:00 PM. Closed on Sundays. You can book appointments online 24/7, and we offer pickup services during business hours. Emergency repairs may be available - please call us!"
   },
   about: {
-    keywords: ['about', 'company', 'who are you', 'snaptechfix', 'business'],
-    response: "🏢 **About SnapTechFix**: We're a professional device repair service specializing in smartphones, tablets, and laptops. With years of experience, certified technicians, and genuine parts, we provide reliable repairs with warranty coverage. We also offer device buyback and training programs!"
+    keywords: ['about', 'company', 'who are you', 'mobizilla', 'business'],
+    response: "🏢 **About Mobizilla**: We're a professional device repair service specializing in smartphones, tablets, and laptops. With years of experience, certified technicians, and genuine parts, we provide reliable repairs with warranty coverage. We also offer device buyback and training programs!"
   }
 };
 
@@ -65,7 +65,7 @@ export default function Chatbot() {
   const [messages, setMessages] = useState<Message[]>([
     {
       id: '1',
-      text: "Hi! 👋 I'm SnapTechFix Assistant. I can help you with questions about our repair services, buyback program, pricing, tracking, and more. How can I help you today?",
+      text: "Hi! 👋 I'm Mobizilla Assistant. I can help you with questions about our repair services, buyback program, pricing, tracking, and more. How can I help you today?",
       sender: 'bot',
       timestamp: new Date()
     }
@@ -160,7 +160,7 @@ export default function Chatbot() {
         <CardTitle className="flex items-center justify-between">
           <div className="flex items-center gap-2">
             <Bot className="h-5 w-5" />
-            SnapTechFix Assistant
+            Mobizilla Assistant
           </div>
           <Button
             variant="ghost"

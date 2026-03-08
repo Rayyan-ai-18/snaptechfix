@@ -508,9 +508,9 @@ class ContentController extends Controller
             // For now, we'll return some default settings
             // In a real implementation, these would be stored in the database
             $settings = [
-                'siteTitle' => 'SnapTechFix',
+                'siteTitle' => 'Mobizilla',
                 'contactPhone' => '+1 (555) 123-4567',
-                'contactEmail' => 'info@snaptechfix.com',
+                'contactEmail' => 'info@mobizilla.com',
                 'contactAddress' => '123 Tech Street, San Francisco, CA 94103'
             ];
             

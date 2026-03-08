@@ -11,6 +11,7 @@ import { GenericSupabaseService, ResourceField, ResourceColumn } from '@/service
 import { SchemaHelpDialog } from './SchemaHelpDialog';
 import { Textarea } from "@/components/ui/textarea";
 import { Switch } from "@/components/ui/switch";
+import { ScrollArea } from "@/components/ui/scroll-area";
 
 interface GenericResourcePageProps {
     title: string;
@@ -18,6 +19,10 @@ interface GenericResourcePageProps {
     columns: ResourceColumn[];
     fields: ResourceField[];
     searchKey?: string;
+    onBeforeSave?: (data: any) => any;
+    onBeforeEdit?: (data: any) => any;
+    headerActions?: React.ReactNode;
+    fallbackData?: any[];
 }
 
 const GenericResourcePage: React.FC<GenericResourcePageProps> = ({
@@ -25,7 +30,11 @@ const GenericResourcePage: React.FC<GenericResourcePageProps> = ({
     tableName,
     columns,
     fields,
-    searchKey = 'name'
+    searchKey = 'name',
+    onBeforeSave,
+    onBeforeEdit,
+    headerActions,
+    fallbackData = []
 }) => {
     const [items, setItems] = useState<any[]>([]);
     const [loading, setLoading] = useState(true);
@@ -45,11 +54,17 @@ const GenericResourcePage: React.FC<GenericResourcePageProps> = ({
         setLoading(true);
         try {
             const data = await GenericSupabaseService.getAll(tableName);
-            setItems(data);
+            if (data && data.length > 0) {
+                setItems(data);
+            } else if (fallbackData.length > 0) {
+                setItems(fallbackData);
+            } else {
+                setItems([]);
+            }
         } catch (error: any) {
             console.error(`Error loading ${tableName}:`, error);
-            if (error?.code === '42P01') { // Undefined table
-                // Don't show error toast immediately on load, just empty state, but maybe show schema help if user tries to interact
+            if (fallbackData.length > 0) {
+                setItems(fallbackData);
             }
         } finally {
             setLoading(false);
@@ -58,7 +73,11 @@ const GenericResourcePage: React.FC<GenericResourcePageProps> = ({
 
     const handleOpenDialog = (item?: any) => {
         setEditingItem(item || null);
-        setFormData(item || {});
+        let initialData = item || {};
+        if (item && onBeforeEdit) {
+            initialData = onBeforeEdit(item);
+        }
+        setFormData(initialData);
         setIsDialogOpen(true);
     };
 
@@ -68,9 +87,6 @@ const GenericResourcePage: React.FC<GenericResourcePageProps> = ({
 
     const handleFileChange = async (key: string, bucket: string, file: File) => {
         try {
-            // Show some loading indicator for upload if needed? 
-            // For now just upload on submit or immediately? 
-            // Let's upload immediately to get URL
             const url = await GenericSupabaseService.uploadImage(bucket, file);
             handleInputChange(key, url);
         } catch (error) {
@@ -90,11 +106,16 @@ const GenericResourcePage: React.FC<GenericResourcePageProps> = ({
 
         setSubmitting(true);
         try {
+            let dataToSave = { ...formData };
+            if (onBeforeSave) {
+                dataToSave = onBeforeSave(dataToSave);
+            }
+
             if (editingItem) {
-                await GenericSupabaseService.update(tableName, editingItem.id, formData);
+                await GenericSupabaseService.update(tableName, editingItem.id, dataToSave);
                 toast({ title: "Success", description: "Item updated successfully" });
             } else {
-                await GenericSupabaseService.create(tableName, formData);
+                await GenericSupabaseService.create(tableName, dataToSave);
                 toast({ title: "Success", description: "Item created successfully" });
             }
             setIsDialogOpen(false);
@@ -131,6 +152,7 @@ const GenericResourcePage: React.FC<GenericResourcePageProps> = ({
             <div className="flex items-center justify-between">
                 <h1 className="text-3xl font-bold tracking-tight">{title}</h1>
                 <div className="flex gap-2">
+                    {headerActions}
                     <Button variant="outline" onClick={() => setShowSchemaHelp(true)}>
                         Database Setup
                     </Button>
@@ -215,57 +237,59 @@ const GenericResourcePage: React.FC<GenericResourcePageProps> = ({
                     <DialogHeader>
                         <DialogTitle>{editingItem ? 'Edit Item' : 'Add New Item'}</DialogTitle>
                     </DialogHeader>
-                    <div className="space-y-4 py-4">
-                        {fields.map(field => (
-                            <div key={field.key} className="space-y-2">
-                                <Label>{field.label}</Label>
-                                {field.type === 'text' && (
-                                    <Input
-                                        value={formData[field.key] || ''}
-                                        onChange={(e) => handleInputChange(field.key, e.target.value)}
-                                    />
-                                )}
-                                {field.type === 'number' && (
-                                    <Input
-                                        type="number"
-                                        value={formData[field.key] || ''}
-                                        onChange={(e) => handleInputChange(field.key, e.target.value)}
-                                    />
-                                )}
-                                {field.type === 'textarea' && (
-                                    <Textarea
-                                        value={formData[field.key] || ''}
-                                        onChange={(e) => handleInputChange(field.key, e.target.value)}
-                                    />
-                                )}
-                                {field.type === 'boolean' && (
-                                    <div className="flex items-center space-x-2">
-                                        <Switch
-                                            checked={formData[field.key] || false}
-                                            onCheckedChange={(checked) => handleInputChange(field.key, checked)}
-                                        />
-                                        <span>{formData[field.key] ? 'Yes' : 'No'}</span>
-                                    </div>
-                                )}
-                                {field.type === 'image' && (
-                                    <div className="space-y-2">
-                                        {formData[field.key] && (
-                                            <img src={formData[field.key]} alt="Preview" className="h-20 w-20 object-contain bg-gray-50 rounded border" />
-                                        )}
+                    <ScrollArea className="max-h-[60vh] pr-4 py-4">
+                        <div className="space-y-4">
+                            {fields.map(field => (
+                                <div key={field.key} className="space-y-2">
+                                    <Label>{field.label}</Label>
+                                    {field.type === 'text' && (
                                         <Input
-                                            type="file"
-                                            accept="image/*"
-                                            onChange={(e) => {
-                                                if (e.target.files?.[0]) {
-                                                    handleFileChange(field.key, field.bucketName || 'images', e.target.files[0]);
-                                                }
-                                            }}
+                                            value={formData[field.key] || ''}
+                                            onChange={(e) => handleInputChange(field.key, e.target.value)}
                                         />
-                                    </div>
-                                )}
-                            </div>
-                        ))}
-                    </div>
+                                    )}
+                                    {field.type === 'number' && (
+                                        <Input
+                                            type="number"
+                                            value={formData[field.key] || ''}
+                                            onChange={(e) => handleInputChange(field.key, e.target.value)}
+                                        />
+                                    )}
+                                    {field.type === 'textarea' && (
+                                        <Textarea
+                                            value={formData[field.key] || ''}
+                                            onChange={(e) => handleInputChange(field.key, e.target.value)}
+                                        />
+                                    )}
+                                    {field.type === 'boolean' && (
+                                        <div className="flex items-center space-x-2">
+                                            <Switch
+                                                checked={formData[field.key] || false}
+                                                onCheckedChange={(checked) => handleInputChange(field.key, checked)}
+                                            />
+                                            <span>{formData[field.key] ? 'Yes' : 'No'}</span>
+                                        </div>
+                                    )}
+                                    {field.type === 'image' && (
+                                        <div className="space-y-2">
+                                            {formData[field.key] && (
+                                                <img src={formData[field.key]} alt="Preview" className="h-20 w-20 object-contain bg-gray-50 rounded border" />
+                                            )}
+                                            <Input
+                                                type="file"
+                                                accept="image/*"
+                                                onChange={(e) => {
+                                                    if (e.target.files?.[0]) {
+                                                        handleFileChange(field.key, field.bucketName || 'images', e.target.files[0]);
+                                                    }
+                                                }}
+                                            />
+                                        </div>
+                                    )}
+                                </div>
+                            ))}
+                        </div>
+                    </ScrollArea>
                     <DialogFooter>
                         <Button variant="outline" onClick={() => setIsDialogOpen(false)}>Cancel</Button>
                         <Button onClick={handleSubmit} disabled={submitting}>

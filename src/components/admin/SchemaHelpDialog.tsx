@@ -55,10 +55,49 @@ CREATE TABLE IF NOT EXISTS public.faqs (
   created_at timestamptz DEFAULT now()
 );
 
--- 4. Enable Storage (if not already enabled)
+-- 4. Create Training Courses Table
+CREATE TABLE IF NOT EXISTS public.training_courses (
+  id uuid PRIMARY KEY DEFAULT gen_random_uuid(),
+  title text NOT NULL,
+  level text NOT NULL,
+  duration text,
+  price text,
+  image_url text,
+  short_description text,
+  detailed_description text,
+  google_form_url text,
+  promotional_text text,
+  key_learning_outcomes jsonb DEFAULT '[]',
+  target_audience jsonb DEFAULT '[]',
+  highlights jsonb DEFAULT '[]',
+  created_at timestamptz DEFAULT now()
+);
+
+-- 5. Create Training Videos Table
+CREATE TABLE IF NOT EXISTS public.training_videos (
+  id uuid PRIMARY KEY DEFAULT gen_random_uuid(),
+  title text NOT NULL,
+  video_url text NOT NULL,
+  description text,
+  thumbnail_url text,
+  created_at timestamptz DEFAULT now()
+);
+
+-- 6. Enable Storage
 -- You need to create these buckets in the Storage section of Supabase dashboard:
 -- - 'brand-logos' (Public)
 -- - 'phone-models' (Public)
+-- - 'training-images' (Public)
+-- - 'training-videos' (Public)
+
+-- Add RLS Policies
+ALTER TABLE public.training_courses ENABLE ROW LEVEL SECURITY;
+CREATE POLICY "Public Access" ON public.training_courses FOR SELECT USING (true);
+CREATE POLICY "Full Access" ON public.training_courses FOR ALL USING (true);
+
+ALTER TABLE public.training_videos ENABLE ROW LEVEL SECURITY;
+CREATE POLICY "Public Access" ON public.training_videos FOR SELECT USING (true);
+CREATE POLICY "Full Access" ON public.training_videos FOR ALL USING (true);
 `}
                         </pre>
                     </div>

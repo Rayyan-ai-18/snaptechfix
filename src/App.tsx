@@ -16,6 +16,9 @@ import Buy from './pages/Buy';
 import Repair from './pages/Repair';
 import BuyBack from './pages/BuyBack';
 import Training from './pages/Training';
+import CourseDetail from './pages/CourseDetail';
+import AllCourses from './pages/AllCourses';
+import TrainingAdmin from './components/admin/pages/TrainingAdmin';
 import Gallery from './pages/Gallery';
 import Blog from './pages/Blog';
 import Contact from './pages/Contact';
@@ -56,6 +59,7 @@ import BlogsPage from './components/admin/pages/Blogs';
 import RepairAdminPage from './components/admin/pages/Repair';
 import WhyChooseUsPage from './components/admin/pages/WhyChooseUs';
 import VideosPage from './components/admin/pages/Videos';
+import TrainingVideosPage from './components/admin/pages/TrainingVideos';
 import MachineryWorkingNaturesPage from './components/admin/pages/MachineryWorkingNatures';
 
 // SEO Pages
@@ -63,7 +67,7 @@ import BangaloreBestMobileRepair2025 from './pages/seo/BangaloreBestMobileRepair
 import IPhoneRepairJayanagar from './pages/seo/IPhoneRepairJayanagar';
 import MacBookRepairBangalore from './pages/seo/MacBookRepairBangalore';
 import ServicePageTemplate from './components/seo/ServicePageTemplate';
-import { WhySnapTechFixBest, IPhone15ScreenCost, MacBookReview, BangalorePriceComparison, DoorstepVsShop } from './pages/seo/BlogPosts';
+import { WhyMobizillaBest, IPhone15ScreenCost, MacBookReview, BangalorePriceComparison, DoorstepVsShop } from './pages/seo/BlogPosts';
 
 // Create a component that pre-loads content
 function AppContent() {
@@ -75,7 +79,7 @@ function AppContent() {
     // Pre-load content in the background
     const initApp = async () => {
       try {
-        console.log('🚀 Initializing SnapTechFix app...');
+        console.log('🚀 Initializing Mobizilla app...');
 
         // Pre-load content immediately
         refreshContent().catch(err => {
@@ -115,7 +119,7 @@ function AppContent() {
       <div className="min-h-screen flex items-center justify-center bg-white">
         <div className="text-center">
           <div className="animate-spin rounded-full h-8 w-8 border-2 border-blue-600 border-t-transparent mx-auto mb-4"></div>
-          <p className="text-lg font-medium text-gray-900">Loading SnapTechFix...</p>
+          <p className="text-lg font-medium text-gray-900">Loading Mobizilla...</p>
         </div>
       </div>
     );
@@ -162,6 +166,10 @@ function AppContent() {
           {/* Blog Group */}
           <Route path="blog/blogs" element={<BlogsPage />} />
 
+          {/* Training Group */}
+          <Route path="training/courses" element={<TrainingAdmin />} />
+          <Route path="training/videos" element={<TrainingVideosPage />} />
+
           {/* Fallback for unimplemented pages */}
           <Route path="*" element={<AdminPagePlaceholder />} />
         </Route>
@@ -177,6 +185,8 @@ function AppContent() {
                 <Route path="/repair" element={<Repair />} />
                 <Route path="/buyback" element={<BuyBack />} />
                 <Route path="/training" element={<Training />} />
+                <Route path="/training/all" element={<AllCourses />} />
+                <Route path="/training/:id" element={<CourseDetail />} />
                 <Route path="/gallery" element={<Gallery />} />
                 <Route path="/blog" element={<Blog />} />
                 <Route path="/contact" element={<Contact />} />
@@ -201,7 +211,7 @@ function AppContent() {
                 <Route path="/surface-repair-bangalore" element={<ServicePageTemplate serviceName="Microsoft Surface Repair" priceStart="₹4,999" slug="surface-repair-bangalore" />} />
 
                 {/* Blog Posts */}
-                <Route path="/blog/why-snaptechfix-best-repair-shop-bangalore-2025" element={<WhySnapTechFixBest />} />
+                <Route path="/blog/why-mobizilla-best-repair-shop-bangalore-2025" element={<WhyMobizillaBest />} />
                 <Route path="/blog/iphone-15-screen-replacement-cost-bangalore" element={<IPhone15ScreenCost />} />
                 <Route path="/blog/macbook-repair-jayanagar-honest-review" element={<MacBookReview />} />
                 <Route path="/blog/bangalore-mobile-repair-price-comparison-2025" element={<BangalorePriceComparison />} />

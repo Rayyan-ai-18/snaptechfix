@@ -15,13 +15,13 @@ $twilioPhoneNumber = 'your_twilio_phone_number';
 
 $sendGridApiKey = 'your_sendgrid_api_key';
 $fromEmail = 'rayyanbusinessofficial@gmail.com';
-$fromName = 'SnapTechFix';
+$fromName = 'Mobizilla';
 
 // Demo contact info
 $demoPhone = '+919731852323';
 $demoEmail = 'rayyanbusinessofficial@gmail.com';
 
-echo \"🚀 SnapTechFix Notification Test\n\";
+echo \"🚀 Mobizilla Notification Test\n\";
 echo \"===================================\n\n\";
 
 // Test data
@@ -47,7 +47,7 @@ echo \"📱 Testing SMS Notification...\n\";
 try {
     $twilioClient = new Client($twilioSid, $twilioAuthToken);
     
-    $message = \"✅ Your SnapTechFix repair order #{$testBooking['public_code']} has been placed successfully! Track your repair status here: {$trackingUrl}\";
+    $message = \"✅ Your Mobizilla repair order #{$testBooking['public_code']} has been placed successfully! Track your repair status here: {$trackingUrl}\";
     
     $result = $twilioClient->messages->create(
         $demoPhone,
@@ -97,13 +97,13 @@ try {
     </head>
     <body>
         <div class='header'>
-            <h1>🔧 SnapTechFix</h1>
+            <h1>🔧 Mobizilla</h1>
             <p>Your trusted device repair partner</p>
         </div>
         
         <div class='content'>
             <h2>Hi {$testBooking['name']},</h2>
-            <p>Thank you for choosing SnapTechFix! Your repair order has been successfully placed.</p>
+            <p>Thank you for choosing Mobizilla! Your repair order has been successfully placed.</p>
             
             <div class='booking-info'>
                 <h3>📋 Order Details</h3>
@@ -125,8 +125,8 @@ try {
                 <a href='{$trackingUrl}' class='button'>Track Your Repair 📱</a>
             </div>
             
-            <p>Need help? Contact us at support@snaptechfix.com</p>
-            <p>&copy; 2024 SnapTechFix. All rights reserved.</p>
+            <p>Need help? Contact us at support@mobizilla.com</p>
+            <p>&copy; 2024 Mobizilla. All rights reserved.</p>
         </div>
     </body>
     </html>\";

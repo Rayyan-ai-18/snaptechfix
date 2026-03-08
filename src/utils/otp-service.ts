@@ -27,7 +27,7 @@ export async function sendOTPWithFast2SMS(
     const cleanPhone = phoneNumber.replace(/^\+91/, '').replace(/\D/g, '');
 
     // Default message template
-    const defaultMessage = `Your SnapTechFix OTP is ${otp}. Valid for 5 minutes. Do not share.`;
+    const defaultMessage = `Your Mobizilla OTP is ${otp}. Valid for 5 minutes. Do not share.`;
     const smsMessage = message || defaultMessage;
 
     console.log('📱 Sending OTP via Fast2SMS:');
@@ -104,7 +104,7 @@ export async function sendOTPWithMSG91(
 ): Promise<OTPResponse> {
   try {
     const cleanPhone = phoneNumber.replace(/^\+91/, '').replace(/\D/g, '');
-    const message = `Your SnapTechFix OTP is ${otp}. Valid for 5 minutes. Do not share.`;
+    const message = `Your Mobizilla OTP is ${otp}. Valid for 5 minutes. Do not share.`;
 
     console.log('📱 Sending OTP via MSG91:');
     console.log('Phone:', cleanPhone);
@@ -198,7 +198,7 @@ export async function sendOTPDemo(
   console.log(`📱 DEMO OTP Service:`);
   console.log(`Phone: ${phoneNumber}`);
   console.log(`OTP: ${otp}`);
-  console.log(`Message: Your SnapTechFix OTP is ${otp}. Valid for 5 minutes.`);
+  console.log(`Message: Your Mobizilla OTP is ${otp}. Valid for 5 minutes.`);
 
   return {
     success: true,
@@ -217,8 +217,8 @@ export async function sendOTP(
   customMessage?: string
 ): Promise<OTPResponse> {
   const message = customMessage || (service === 'repair'
-    ? `🔧 Your SnapTechFix Repair OTP is ${otp}. Valid for 5 minutes. Do not share.`
-    : `💰 Your SnapTechFix BuyBack OTP is ${otp}. Valid for 5 minutes.`);
+    ? `🔧 Your Mobizilla Repair OTP is ${otp}. Valid for 5 minutes. Do not share.`
+    : `💰 Your Mobizilla BuyBack OTP is ${otp}. Valid for 5 minutes.`);
 
   console.log('🚀 Starting OTP sending process...');
   console.log('Service:', service);

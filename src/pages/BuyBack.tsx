@@ -50,7 +50,7 @@ export default function BuyBack() {
     return (
       <div ref={formAnchorRef} className="min-h-screen bg-gradient-to-b from-background to-muted/20 py-6 sm:py-8 md:py-12 lg:py-20">
         <Helmet>
-          <title>Device Buyback Request | SnapTechFix</title>
+          <title>Device Buyback Request | Mobizilla</title>
           <meta name="description" content="Submit your device buyback request with our easy multi-step form. Get the best price for your device." />
         </Helmet>
 
@@ -76,8 +76,8 @@ export default function BuyBack() {
   return (
     <div className="min-h-screen bg-gradient-to-b from-background to-muted/20 py-6 sm:py-8 md:py-12 lg:py-20">
       <Helmet>
-        <title>Sell Your Device - Buyback | SnapTechFix</title>
-        <meta name="description" content="Sell your old device and get instant quotes at SnapTechFix." />
+        <title>Sell Your Device - Buyback | Mobizilla</title>
+        <meta name="description" content="Sell your old device and get instant quotes at Mobizilla." />
       </Helmet>
 
       <div className="container mx-auto px-4">

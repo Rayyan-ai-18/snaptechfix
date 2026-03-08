@@ -87,8 +87,8 @@ export default function OrderTracking() {
   return (
     <div className="container mx-auto px-4 py-12">
       <Helmet>
-        <title>Track Your Repair | SnapTechFix</title>
-        <meta name="description" content="Track your device repair status with SnapTechFix. Get real-time updates on your repair progress." />
+        <title>Track Your Repair | Mobizilla</title>
+        <meta name="description" content="Track your device repair status with Mobizilla. Get real-time updates on your repair progress." />
       </Helmet>
 
       <div className="max-w-4xl mx-auto">
@@ -196,7 +196,7 @@ export default function OrderTracking() {
                   <div>
                     <h4 className="font-semibold mb-2">Contact Support</h4>
                     <p className="text-sm text-muted-foreground mb-1">Phone: +91-XXXXXXXXXX</p>
-                    <p className="text-sm text-muted-foreground mb-1">Email: support@snaptechfix.com</p>
+                    <p className="text-sm text-muted-foreground mb-1">Email: support@mobizilla.com</p>
                     <p className="text-sm text-muted-foreground">Hours: Mon-Sat 9AM-7PM</p>
                   </div>
                   <div>

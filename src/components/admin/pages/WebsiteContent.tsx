@@ -56,17 +56,17 @@ export default function WebsiteContentPage() {
             setContent({
                 heroTitle: heroTitle?.content || "Your One-Stop Solution for Mobile Repairs & Buyback",
                 heroSubtitle: heroSubtitle?.content || "Expert technicians, genuine parts, and hassle-free service for all your device needs.",
-                aboutUs: aboutUs?.content || `<h2>About SnapTechFix</h2>
-<p>SnapTechFix is your trusted partner for all device repair needs. With years of experience and certified technicians, we provide quality service you can rely on.</p>
+                aboutUs: aboutUs?.content || `<h2>About Mobizilla</h2>
+<p>Mobizilla is your trusted partner for all device repair needs. With years of experience and certified technicians, we provide quality service you can rely on.</p>
 
-<p>At <strong>SnapTechFix</strong>, we believe in transforming the mobile experience for everyone. Since our inception, we've been at the forefront of <em>mobile repair</em>, <em>device refurbishing</em>, and <em>mobile accessory solutions</em>, offering high-quality services at affordable prices.</p>
+<p>At <strong>Mobizilla</strong>, we believe in transforming the mobile experience for everyone. Since our inception, we've been at the forefront of <em>mobile repair</em>, <em>device refurbishing</em>, and <em>mobile accessory solutions</em>, offering high-quality services at affordable prices.</p>
 
-<h3>Why Choose SnapTechFix?</h3>
+<h3>Why Choose Mobizilla?</h3>
 
 <ul>
   <li><strong>Expert Mobile Repair Services</strong><br>Our certified technicians specialize in all major brands, including Apple, Samsung, Xiaomi, Oppo, Vivo, and more.</li>
   
-  <li><strong>Buy, Sell & Exchange Phones</strong><br>Looking to upgrade your phone or sell your old one? SnapTechFix offers honest device evaluations and competitive pricing.</li>
+  <li><strong>Buy, Sell & Exchange Phones</strong><br>Looking to upgrade your phone or sell your old one? Mobizilla offers honest device evaluations and competitive pricing.</li>
   
   <li><strong>Advanced Repair Lab</strong><br>Our lab is fully equipped with dust-free zones, laser machines, CNC glass cutting, and flex bonding tools.</li>
 </ul>`,
@@ -296,7 +296,7 @@ export default function WebsiteContentPage() {
                                     type="email"
                                     value={content.contactEmail}
                                     onChange={(e) => updateField("contactEmail", e.target.value)}
-                                    placeholder="contact@snaptechfix.com"
+                                    placeholder="contact@mobizilla.com"
                                 />
                             </div>
 

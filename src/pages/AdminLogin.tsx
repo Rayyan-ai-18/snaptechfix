@@ -67,7 +67,7 @@ export default function AdminLogin() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-blue-50 to-purple-50 flex items-center justify-center p-4 sm:p-6">
       <Helmet>
-        <title>Admin Login — SnapTechFix</title>
+        <title>Admin Login — Mobizilla</title>
         <meta name="robots" content="noindex" />
       </Helmet>
 
@@ -76,7 +76,7 @@ export default function AdminLogin() {
           <div className="mb-4 sm:mb-6 flex flex-col sm:flex-row items-center justify-center space-y-3 sm:space-y-0 sm:space-x-3">
             <Shield className="h-10 w-10 sm:h-12 sm:w-12 text-blue-600" />
             <div className="text-center sm:text-left">
-              <h1 className="text-xl sm:text-2xl font-bold text-gray-900">SnapTechFix</h1>
+              <h1 className="text-xl sm:text-2xl font-bold text-gray-900">Mobizilla</h1>
               <p className="text-xs sm:text-sm text-blue-600">Admin Portal</p>
             </div>
           </div>
@@ -98,7 +98,7 @@ export default function AdminLogin() {
                 type="email"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                placeholder="admin@snaptechfix.com"
+                placeholder="admin@mobizilla.com"
                 required
                 className="bg-white h-10 sm:h-11 text-sm sm:text-base"
                 disabled={loading}

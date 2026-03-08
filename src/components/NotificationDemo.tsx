@@ -31,7 +31,7 @@ export default function NotificationDemo() {
   return (
     <div className="container mx-auto px-4 py-12 max-w-4xl">
       <div className="text-center mb-8">
-        <h1 className="text-4xl font-bold mb-4">📱 SnapTechFix Notification System</h1>
+        <h1 className="text-4xl font-bold mb-4">📱 Mobizilla Notification System</h1>
         <p className="text-xl text-muted-foreground">
           SMS & Email Notification Demo - Fully Configured & Ready!
         </p>
@@ -145,7 +145,7 @@ export default function NotificationDemo() {
               <div className="mt-6 p-4 bg-gray-50 rounded-lg">
                 <h4 className="font-medium mb-3">📱 Sample SMS Message:</h4>
                 <div className="bg-white p-3 rounded border text-sm">
-                  ✅ Your SnapTechFix repair order #{trackingCode} has been placed successfully! 
+                  ✅ Your Mobizilla repair order #{trackingCode} has been placed successfully! 
                   Track your repair status here: http://127.0.0.1:5174/track/{trackingCode}
                 </div>
               </div>

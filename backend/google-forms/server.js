@@ -16,8 +16,8 @@ const __dirname = path.dirname(__filename);
 const app = express();
 const PORT = process.env.PORT || 5002;
 const SPREADSHEET_ID = process.env.SPREADSHEET_ID;
-const ADMIN_EMAIL = process.env.ADMIN_EMAIL || "admin@snaptechfix.com";
-const FROM_EMAIL = process.env.FROM_EMAIL || process.env.SMTP_USER || "no-reply@snaptechfix.com";
+const ADMIN_EMAIL = process.env.ADMIN_EMAIL || "admin@mobizilla.com";
+const FROM_EMAIL = process.env.FROM_EMAIL || process.env.SMTP_USER || "no-reply@mobizilla.com";
 
 // Middleware
 app.use(bodyParser.json());
@@ -178,7 +178,7 @@ async function sendAdminNotification(formData) {
 // Function to send auto-responder to user
 async function sendUserAutoResponder(formData) {
   try {
-    const subject = `Thank you for your ${formData.serviceType} request - SnapTechFix`;
+    const subject = `Thank you for your ${formData.serviceType} request - Mobizilla`;
     
     const emailBody = `
       <h2>Thank you for your ${formData.serviceType} request!</h2>
@@ -205,13 +205,13 @@ async function sendUserAutoResponder(formData) {
       <p>If you have any questions, please don't hesitate to contact us:</p>
       <ul>
         <li>Phone: +91 7483517447</li>
-        <li>Email: snaptechfixindia@gmail.com</li>
+        <li>Email: mobizillaindia@gmail.com</li>
       </ul>
       
-      <p>Thank you for choosing SnapTechFix!</p>
+      <p>Thank you for choosing Mobizilla!</p>
       
       <p>Best regards,<br>
-      The SnapTechFix Team</p>
+      The Mobizilla Team</p>
     `;
     
     await sendEmail({ to: formData.email, subject, html: emailBody });

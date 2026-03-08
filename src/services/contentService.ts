@@ -207,18 +207,18 @@ export class ContentService {
 
       if (data) {
         return {
-          siteTitle: data.site_title || 'SnapTechFix',
+          siteTitle: data.site_title || 'Mobizilla',
           contactPhone: data.contact_phone || '+91 7483517447',
-          contactEmail: data.contact_email || 'support@snaptechfix.com',
+          contactEmail: data.contact_email || 'support@mobizilla.com',
           contactAddress: data.contact_address || 'Bangalore, Karnataka, India',
           lastModified: data.updated_at || data.created_at || new Date().toISOString()
         };
       }
 
       return {
-        siteTitle: 'SnapTechFix',
+        siteTitle: 'Mobizilla',
         contactPhone: '+91 7483517447',
-        contactEmail: 'support@snaptechfix.com',
+        contactEmail: 'support@mobizilla.com',
         contactAddress: 'Bangalore, Karnataka, India'
       };
     } catch (error) {
@@ -323,7 +323,7 @@ export class ContentService {
           contactPhone: data.contact_phone || '+91 9731852323',
           contactEmail: data.contact_email || 'rayyanbusinessofficial@gmail.com',
           contactAddress: data.contact_address || 'Bangalore, Karnataka, India',
-          aboutUs: data.about_us || 'SnapTechFix is your trusted partner for all device repair needs. With years of experience and certified technicians, we provide quality service you can rely on.',
+          aboutUs: data.about_us || 'Mobizilla is your trusted partner for all device repair needs. With years of experience and certified technicians, we provide quality service you can rely on.',
           servicesDescription: data.services_description || 'From professional repairs to technical training, we provide comprehensive solutions for all your mobile device needs with expert care and quality guarantee.'
         };
       }
@@ -334,7 +334,7 @@ export class ContentService {
         contactPhone: '+91 9731852323',
         contactEmail: 'rayyanbusinessofficial@gmail.com',
         contactAddress: 'Bangalore, Karnataka, India',
-        aboutUs: 'SnapTechFix is your trusted partner for all device repair needs. With years of experience and certified technicians, we provide quality service you can rely on.',
+        aboutUs: 'Mobizilla is your trusted partner for all device repair needs. With years of experience and certified technicians, we provide quality service you can rely on.',
         servicesDescription: 'From professional repairs to technical training, we provide comprehensive solutions for all your mobile device needs with expert care and quality guarantee.'
       };
     } catch (error) {

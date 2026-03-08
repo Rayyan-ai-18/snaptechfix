@@ -67,7 +67,7 @@ export class GuaranteedOTPService {
     // Your actual Fast2SMS API key from environment
     const apiKey = import.meta.env.VITE_FAST2SMS_API_KEY;
 
-    const message = `Your SnapTechFix ${type === 'repair' ? 'Repair' : 'BuyBack'} OTP is ${otp}. Valid for 5 minutes. Do not share this code.`;
+    const message = `Your Mobizilla ${type === 'repair' ? 'Repair' : 'BuyBack'} OTP is ${otp}. Valid for 5 minutes. Do not share this code.`;
 
     try {
       console.log('📱 Sending real SMS via Fast2SMS to:', cleanPhone);
@@ -115,7 +115,7 @@ export class GuaranteedOTPService {
    * Send via Twilio - Direct SMS delivery
    */
   private async sendViaTwilioDirect(phoneNumber: string, otp: string, type: string): Promise<OTPResponse> {
-    const message = `Your SnapTechFix ${type === 'repair' ? 'Repair' : 'BuyBack'} OTP is ${otp}. Valid for 5 minutes.`;
+    const message = `Your Mobizilla ${type === 'repair' ? 'Repair' : 'BuyBack'} OTP is ${otp}. Valid for 5 minutes.`;
 
     // Twilio credentials from environment
     const accountSid = import.meta.env.VITE_TWILIO_ACCOUNT_SID;
@@ -162,7 +162,7 @@ export class GuaranteedOTPService {
    */
   private async sendViaTextLocalReal(phoneNumber: string, otp: string, type: string): Promise<OTPResponse> {
     const cleanPhone = phoneNumber.replace(/\D/g, '').replace(/^91/, '');
-    const message = `Your SnapTechFix ${type === 'repair' ? 'Repair' : 'BuyBack'} OTP is ${otp}. Valid for 5 minutes.`;
+    const message = `Your Mobizilla ${type === 'repair' ? 'Repair' : 'BuyBack'} OTP is ${otp}. Valid for 5 minutes.`;
 
     try {
       console.log('📱 Sending real SMS via TextLocal to:', cleanPhone);
@@ -205,11 +205,11 @@ export class GuaranteedOTPService {
    * Console display for guaranteed delivery
    */
   private async sendViaConsoleDisplay(phoneNumber: string, otp: string, type: string): Promise<OTPResponse> {
-    const message = `Your SnapTechFix ${type === 'repair' ? 'Repair' : 'BuyBack'} OTP is: ${otp}. Valid for 5 minutes.`;
+    const message = `Your Mobizilla ${type === 'repair' ? 'Repair' : 'BuyBack'} OTP is: ${otp}. Valid for 5 minutes.`;
 
     // Clear console and display prominently
     console.clear();
-    console.log(`%c🎯 SnapTechFix OTP READY!`, 'color: #00ff00; font-size: 24px; font-weight: bold; background: #000; padding: 10px;');
+    console.log(`%c🎯 Mobizilla OTP READY!`, 'color: #00ff00; font-size: 24px; font-weight: bold; background: #000; padding: 10px;');
     console.log(`%c📱 Phone: ${phoneNumber}`, 'color: #00bfff; font-size: 18px; font-weight: bold;');
     console.log(`%c🔢 OTP: ${otp}`, 'color: #ff6b35; font-size: 28px; font-weight: bold; background: #fffacd; padding: 5px;');
     console.log(`%c📝 Type: ${type.toUpperCase()}`, 'color: #9370db; font-size: 16px;');
@@ -226,7 +226,7 @@ export class GuaranteedOTPService {
     if ('Notification' in window) {
       Notification.requestPermission().then(permission => {
         if (permission === 'granted') {
-          new Notification('SnapTechFix OTP Ready!', {
+          new Notification('Mobizilla OTP Ready!', {
             body: `Your OTP is: ${otp}`,
             icon: '/favicon.ico'
           });

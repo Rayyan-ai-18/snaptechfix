@@ -20,7 +20,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
           <div className="flex h-16 items-center justify-between">
             <div className="flex items-center">
               <Link to="/" className="text-xl font-bold">
-                SnapTechFix Admin
+                Mobizilla Admin
               </Link>
             </div>
             <div className="flex items-center gap-4">

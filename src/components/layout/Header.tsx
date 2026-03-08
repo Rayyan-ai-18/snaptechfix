@@ -102,7 +102,7 @@ export default function Header() {
           <a
             href={`tel:${contactPhone.replace(/\s/g, '')}`}
             className="flex items-center gap-2 text-primary hover:text-primary/80 transition-colors"
-            aria-label="Call SnapTechFix"
+            aria-label="Call Mobizilla"
           >
             <Phone className="h-4 w-4" />
             <span className="text-sm font-medium">{contactPhone}</span>
@@ -153,7 +153,7 @@ export default function Header() {
           <a
             href="tel:+917483517447"
             className="flex items-center text-primary hover:text-primary/80 transition-colors p-2"
-            aria-label="Call SnapTechFix"
+            aria-label="Call Mobizilla"
           >
             <Phone className="h-5 w-5" />
           </a>

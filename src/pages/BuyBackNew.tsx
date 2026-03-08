@@ -50,7 +50,7 @@ export default function BuyBackNew() {
     return (
       <div ref={formAnchorRef} className="min-h-screen bg-gradient-to-b from-background to-muted/20 py-6 sm:py-8 md:py-12 lg:py-20">
         <Helmet>
-          <title>Device Buyback Request | SnapTechFix</title>
+          <title>Device Buyback Request | Mobizilla</title>
           <meta name="description" content="Submit your device buyback request with our easy multi-step form. Get the best value for your device." />
         </Helmet>
 
@@ -83,7 +83,7 @@ export default function BuyBackNew() {
   return (
     <div className="min-h-screen bg-gradient-to-b from-background to-muted/20 py-6 sm:py-8 md:py-12 lg:py-20">
       <Helmet>
-        <title>Smart BuyBack | SnapTechFix</title>
+        <title>Smart BuyBack | Mobizilla</title>
         <meta name="description" content="Get an instant quote for your device with our smart buyback program. Quick, easy, and secure process." />
       </Helmet>
 
@@ -184,7 +184,7 @@ export default function BuyBackNew() {
           </Card>
 
           <div className="mt-8 sm:mt-12 text-center text-xs sm:text-sm text-muted-foreground px-2">
-            <p>Questions? Contact our support team at <a href="mailto:support@snaptechfix.com" className="text-primary hover:underline">support@snaptechfix.com</a></p>
+            <p>Questions? Contact our support team at <a href="mailto:support@mobizilla.com" className="text-primary hover:underline">support@mobizilla.com</a></p>
           </div>
         </motion.div>
       </div>

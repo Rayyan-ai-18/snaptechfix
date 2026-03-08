@@ -105,7 +105,7 @@ export default function AdvancedAdminDashboard() {
   });
 
   const [seoMetrics, setSeoMetrics] = useState<SEOMetrics>({
-    pageTitle: 'SnapTechFix - Professional Device Repair & Services',
+    pageTitle: 'Mobizilla - Professional Device Repair & Services',
     metaDescription: 'Expert repair services for smartphones, tablets, and laptops with genuine parts and warranty coverage.',
     keywords: ['phone repair', 'laptop repair', 'device repair', 'mobile repair', 'screen replacement'],
     robotsTxt: 'Active',
@@ -133,7 +133,7 @@ export default function AdvancedAdminDashboard() {
     contactPhone: '+91 9731852323',
     contactEmail: 'rayyanbusinessofficial@gmail.com',
     contactAddress: 'Bangalore, Karnataka, India',
-    aboutUs: 'SnapTechFix is your trusted partner for all device repair needs. With years of experience and certified technicians, we provide quality service you can rely on.',
+    aboutUs: 'Mobizilla is your trusted partner for all device repair needs. With years of experience and certified technicians, we provide quality service you can rely on.',
     servicesDescription: 'From professional repairs to technical training, we provide comprehensive solutions for all your mobile device needs with expert care and quality guarantee.'
   });
 
@@ -399,7 +399,7 @@ export default function AdvancedAdminDashboard() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-gray-50 to-blue-50">
       <Helmet>
-        <title>Advanced Admin Dashboard | SnapTechFix</title>
+        <title>Advanced Admin Dashboard | Mobizilla</title>
         <meta name="robots" content="noindex" />
       </Helmet>
 
@@ -411,7 +411,7 @@ export default function AdvancedAdminDashboard() {
               <Shield className="h-6 w-6 sm:h-8 sm:w-8 text-blue-600" />
               <div>
                 <h1 className="text-base sm:text-xl font-bold text-gray-900">
-                  <span className="hidden sm:inline">SnapTechFix Admin</span>
+                  <span className="hidden sm:inline">Mobizilla Admin</span>
                   <span className="sm:hidden">STF Admin</span>
                 </h1>
                 <Badge className="bg-gradient-to-r from-blue-500 to-purple-500 text-white text-xs">

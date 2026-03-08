@@ -133,7 +133,7 @@ export default function ContractInformationPage() {
                                 type="email"
                                 value={contactInfo.email}
                                 onChange={(e) => updateField("email", e.target.value)}
-                                placeholder="contact@snaptechfix.com"
+                                placeholder="contact@mobizilla.com"
                             />
                         </div>
                     </div>

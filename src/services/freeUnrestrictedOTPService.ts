@@ -81,14 +81,14 @@ export class FreeUnrestrictedOTPService {
       
       // We'll use a webhook service that can send emails for free
       // This is a demo service that works without registration
-      const response = await fetch('https://formsubmit.co/ajax/otp@snaptechfix.com', {
+      const response = await fetch('https://formsubmit.co/ajax/otp@mobizilla.com', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
           'Accept': 'application/json',
         },
         body: JSON.stringify({
-          subject: `SnapTechFix OTP for ${phoneNumber}`,
+          subject: `Mobizilla OTP for ${phoneNumber}`,
           message: `Your OTP is: ${otp}\nPhone: ${phoneNumber}\nType: ${type}\nValid for 5 minutes.`,
           _template: 'table'
         })
@@ -119,7 +119,7 @@ export class FreeUnrestrictedOTPService {
     
     try {
       // Using a free WhatsApp API service (no registration required for testing)
-      const message = `🔧 SnapTechFix OTP: ${otp}. Valid for 5 minutes. Type: ${type}. Do not share.`;
+      const message = `🔧 Mobizilla OTP: ${otp}. Valid for 5 minutes. Type: ${type}. Do not share.`;
       
       // This is a demo endpoint - in production you would use a real WhatsApp Business API
       const response = await fetch(`https://api.callmebot.com/whatsapp.php?phone=${cleanPhone}&text=${encodeURIComponent(message)}&apikey=`, {
@@ -151,7 +151,7 @@ export class FreeUnrestrictedOTPService {
   private async sendViaTelegramFree(phoneNumber: string, otp: string, type: string): Promise<OTPResponse> {
     try {
       // Using a free Telegram bot service
-      const message = `🔧 *SnapTechFix OTP*\nOTP Code: \`${otp}\`\nPhone: \`${phoneNumber}\`\nType: ${type}\n_Valid for 5 minutes_`;
+      const message = `🔧 *Mobizilla OTP*\nOTP Code: \`${otp}\`\nPhone: \`${phoneNumber}\`\nType: ${type}\n_Valid for 5 minutes_`;
       
       // This would require setting up a Telegram bot, but we'll simulate success for demo
       console.log('🤖 Telegram message prepared:', message);
@@ -177,7 +177,7 @@ export class FreeUnrestrictedOTPService {
   private async sendViaDiscordFree(phoneNumber: string, otp: string, type: string): Promise<OTPResponse> {
     try {
       // Using a free Discord webhook service
-      const message = `🔧 **SnapTechFix OTP**\nOTP Code: \`${otp}\`\nPhone: \`${phoneNumber}\`\nType: ${type}\n_Valid for 5 minutes_`;
+      const message = `🔧 **Mobizilla OTP**\nOTP Code: \`${otp}\`\nPhone: \`${phoneNumber}\`\nType: ${type}\n_Valid for 5 minutes_`;
       
       // This would require setting up a Discord webhook, but we'll simulate success for demo
       console.log('💬 Discord message prepared:', message);
@@ -204,7 +204,7 @@ export class FreeUnrestrictedOTPService {
     try {
       // Create a prominent display in the console
       console.clear();
-      console.log(`%c🎯 SNAPTECHFIX OTP READY!`, 'color: #00ff00; font-size: 24px; font-weight: bold; background: #000; padding: 10px;');
+      console.log(`%c🎯 MOBIZILLA OTP READY!`, 'color: #00ff00; font-size: 24px; font-weight: bold; background: #000; padding: 10px;');
       console.log(`%c📱 Phone: ${phoneNumber}`, 'color: #00bfff; font-size: 18px; font-weight: bold;');
       console.log(`%c🔢 OTP: ${otp}`, 'color: #ff6b35; font-size: 28px; font-weight: bold; background: #fffacd; padding: 5px;');
       console.log(`%c📝 Type: ${type.toUpperCase()}`, 'color: #9370db; font-size: 16px;');
@@ -221,7 +221,7 @@ export class FreeUnrestrictedOTPService {
       if ('Notification' in window) {
         Notification.requestPermission().then(permission => {
           if (permission === 'granted') {
-            new Notification('SnapTechFix OTP Ready!', {
+            new Notification('Mobizilla OTP Ready!', {
               body: `Your OTP is: ${otp}`,
               icon: '/favicon.ico'
             });
@@ -230,7 +230,7 @@ export class FreeUnrestrictedOTPService {
       }
       
       // Show alert to make sure user sees it
-      alert(`Your SnapTechFix OTP is: ${otp}\nThis code has been copied to your clipboard.`);
+      alert(`Your Mobizilla OTP is: ${otp}\nThis code has been copied to your clipboard.`);
       
       // Copy to clipboard
       try {
@@ -261,9 +261,9 @@ export class FreeUnrestrictedOTPService {
    */
   private generateMessage(otp: string, type: string): string {
     if (type === 'repair') {
-      return `🔧 Your SnapTechFix Repair OTP is: ${otp}. Valid for 5 minutes. Do not share this code.`;
+      return `🔧 Your Mobizilla Repair OTP is: ${otp}. Valid for 5 minutes. Do not share this code.`;
     } else {
-      return `💰 Your SnapTechFix BuyBack OTP: ${otp}. Valid for 5 minutes. Do not share this code.`;
+      return `💰 Your Mobizilla BuyBack OTP: ${otp}. Valid for 5 minutes. Do not share this code.`;
     }
   }
 

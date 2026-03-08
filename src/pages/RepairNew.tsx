@@ -27,7 +27,7 @@ export default function RepairNew() {
   return (
     <div className="min-h-screen bg-gradient-to-b from-background to-muted/20 py-6 sm:py-8 md:py-12 lg:py-20">
       <Helmet>
-        <title>Repair Services | SnapTechFix</title>
+        <title>Repair Services | Mobizilla</title>
         <meta name="description" content="Professional device repair services with genuine parts and warranty. Fast, reliable, and affordable repairs for all your devices." />
       </Helmet>
 
@@ -130,7 +130,7 @@ export default function RepairNew() {
           </Card>
 
           <div className="mt-8 sm:mt-12 text-center text-xs sm:text-sm text-muted-foreground px-2">
-            <p>Questions? Contact our support team at <a href="mailto:support@snaptechfix.com" className="text-primary hover:underline">support@snaptechfix.com</a></p>
+            <p>Questions? Contact our support team at <a href="mailto:support@mobizilla.com" className="text-primary hover:underline">support@mobizilla.com</a></p>
           </div>
         </motion.div>
       </div>

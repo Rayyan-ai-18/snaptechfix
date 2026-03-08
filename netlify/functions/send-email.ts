@@ -30,7 +30,7 @@ export const handler: Handler = async (event) => {
       port: parseInt(process.env.SMTP_PORT || '587'),
       secure: false,
       auth: {
-        user: process.env.SMTP_USER || 'support@snaptechfix.com',
+        user: process.env.SMTP_USER || 'support@mobizilla.com',
         pass: process.env.SMTP_PASS
       },
       tls: {
@@ -39,11 +39,11 @@ export const handler: Handler = async (event) => {
     });
 
     // Use customer email if provided
-    const recipientEmail = customerEmail || to || process.env.ADMIN_EMAIL || 'snaptechfixindia@gmail.com';
-    const fromEmail = process.env.FROM_EMAIL || process.env.SMTP_USER || 'support@snaptechfix.com';
+    const recipientEmail = customerEmail || to || process.env.ADMIN_EMAIL || 'mobizillaindia@gmail.com';
+    const fromEmail = process.env.FROM_EMAIL || process.env.SMTP_USER || 'support@mobizilla.com';
     
     // Also send to admin
-    const adminEmail = process.env.ADMIN_EMAIL || 'snaptechfixindia@gmail.com';
+    const adminEmail = process.env.ADMIN_EMAIL || 'mobizillaindia@gmail.com';
     const recipients = recipientEmail === adminEmail ? adminEmail : `${recipientEmail}, ${adminEmail}`;
 
     // Parse description for service type
@@ -70,7 +70,7 @@ export const handler: Handler = async (event) => {
     }
 
     const mailOptions = {
-      from: `"SnapTechFix Support" <${fromEmail}>`,
+      from: `"Mobizilla Support" <${fromEmail}>`,
       to: recipients,
       subject: `${serviceIcon} ${serviceType} Request Confirmed - ${trackingCode}`,
       html: `
@@ -88,7 +88,7 @@ export const handler: Handler = async (event) => {
                   <!-- Header -->
                   <tr>
                     <td style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 40px 30px; text-align: center;">
-                      <h1 style="color: #ffffff; margin: 0; font-size: 32px;">${serviceIcon} SnapTechFix</h1>
+                      <h1 style="color: #ffffff; margin: 0; font-size: 32px;">${serviceIcon} Mobizilla</h1>
                       <p style="color: #ffffff; margin: 10px 0 0 0; font-size: 16px;">${serviceType} Request Confirmed!</p>
                     </td>
                   </tr>
@@ -138,7 +138,7 @@ export const handler: Handler = async (event) => {
                   <tr>
                     <td style="background-color: #333333; padding: 20px; text-align: center;">
                       <p style="color: #ffffff; margin: 0; font-size: 14px;">
-                        © 2025 SnapTechFix. Trusted device repair services.
+                        © 2025 Mobizilla. Trusted device repair services.
                       </p>
                     </td>
                   </tr>

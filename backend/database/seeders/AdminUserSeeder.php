@@ -14,7 +14,7 @@ class AdminUserSeeder extends Seeder
     {
         \App\Models\User::create([
             'name' => 'Admin User',
-            'email' => 'admin@snaptechfix.com',
+            'email' => 'admin@mobizilla.com',
             'password' => bcrypt('admin123'),
             'is_admin' => true,
         ]);

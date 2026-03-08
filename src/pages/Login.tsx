@@ -21,16 +21,16 @@ export default function Login() {
   return (
     <div className="container mx-auto px-4 py-10">
       <Helmet>
-        <title>Login — SnapTechFix</title>
+        <title>Login — Mobizilla</title>
         <meta
           name="description"
-          content="Sign in to your SnapTechFix account to access repair services, buy products, and more."
+          content="Sign in to your Mobizilla account to access repair services, buy products, and more."
         />
       </Helmet>
 
       <div className="mx-auto max-w-md">
         <div className="text-center mb-8">
-          <h1 className="text-3xl font-bold mb-2">Welcome to SnapTechFix</h1>
+          <h1 className="text-3xl font-bold mb-2">Welcome to Mobizilla</h1>
           <p className="text-muted-foreground">
             Please sign in to access all features or continue as guest to browse.
           </p>

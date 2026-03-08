@@ -1,7 +1,7 @@
 import { supabase } from '@/integrations/supabase/client';
 
 // Local storage fallback for tracking data
-const TRACKING_STORAGE_KEY = 'snaptechfix_tracking_data';
+const TRACKING_STORAGE_KEY = 'mobizilla_tracking_data';
 
 // Helper functions for local storage
 function saveTrackingData(trackingCode: string, orderData: any) {
@@ -337,7 +337,7 @@ async function sendDirectSMS(customerName: string, trackingCode: string, deviceI
     const TWILIO_AUTH_TOKEN = import.meta.env.VITE_TWILIO_AUTH_TOKEN || 'your_twilio_auth_token'
     const TWILIO_PHONE_NUMBER = import.meta.env.VITE_TWILIO_PHONE_NUMBER || 'your_twilio_phone_number'
     
-    const message = `🔧 Hi ${customerName}! Your SnapTechFix repair booking for ${deviceInfo} is confirmed! Tracking Code: ${trackingCode}. Track: https://snaptechfix.com/track/${trackingCode}`
+    const message = `🔧 Hi ${customerName}! Your Mobizilla repair booking for ${deviceInfo} is confirmed! Tracking Code: ${trackingCode}. Track: https://mobizilla.com/track/${trackingCode}`
     
     const auth = btoa(`${TWILIO_ACCOUNT_SID}:${TWILIO_AUTH_TOKEN}`)
     
@@ -382,7 +382,7 @@ async function sendDirectEmail(customerName: string, trackingCode: string, devic
       trackingCode,
       deviceInfo,
       estimatedCost,
-      to: import.meta.env.VITE_ADMIN_EMAIL || 'snaptechfixindia@gmail.com'
+      to: import.meta.env.VITE_ADMIN_EMAIL || 'mobizillaindia@gmail.com'
     }
 
     console.log('📧 Sending email via SMTP server...', emailData)

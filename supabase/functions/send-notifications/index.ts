@@ -37,8 +37,8 @@ serve(async (req) => {
 
       // Generate OTP message based on type
       const message = type === 'repair'
-        ? `🔐 Your SnapTechFix OTP is: ${otp}. Valid for 5 minutes. Do not share this code.`
-        : `🔐 Your SnapTechFix BuyBack OTP: ${otp}. Valid for 5 minutes.`
+        ? `🔐 Your Mobizilla OTP is: ${otp}. Valid for 5 minutes. Do not share this code.`
+        : `🔐 Your Mobizilla BuyBack OTP: ${otp}. Valid for 5 minutes.`
 
       // Send OTP SMS
       const otpResult = await sendOTP(phone_number, message)
@@ -132,7 +132,7 @@ async function sendOTP(to: string, message: string) {
 
 async function sendSMS(to: string, customerName: string, trackingCode: string, deviceInfo: string) {
   try {
-    const message = `🔧 Hi ${customerName}! Your SnapTechFix repair booking for ${deviceInfo} is confirmed! Tracking Code: ${trackingCode}. Track status: https://snaptechfix.com/track/${trackingCode}`
+    const message = `🔧 Hi ${customerName}! Your Mobizilla repair booking for ${deviceInfo} is confirmed! Tracking Code: ${trackingCode}. Track status: https://mobizilla.com/track/${trackingCode}`
 
     const auth = btoa(`${TWILIO_ACCOUNT_SID}:${TWILIO_AUTH_TOKEN}`)
 
@@ -172,14 +172,14 @@ async function sendEmail(to: string, customerName: string, trackingCode: string,
       }],
       from: {
         email: 'rayyanbusinessofficial@gmail.com',
-        name: 'SnapTechFix Support'
+        name: 'Mobizilla Support'
       },
       content: [{
         type: 'text/html',
         value: `
           <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;">
             <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 30px; text-align: center;">
-              <h1 style="color: white; margin: 0;">🔧 SnapTechFix</h1>
+              <h1 style="color: white; margin: 0;">🔧 Mobizilla</h1>
               <p style="color: white; margin: 10px 0 0 0;">Repair Booking Confirmed!</p>
             </div>
             
@@ -197,7 +197,7 @@ async function sendEmail(to: string, customerName: string, trackingCode: string,
               </div>
               
               <div style="text-align: center; margin: 30px 0;">
-                <a href="https://snaptechfix.com/track/${trackingCode}" 
+                <a href="https://mobizilla.com/track/${trackingCode}" 
                    style="background: #667eea; color: white; padding: 12px 24px; text-decoration: none; border-radius: 6px; display: inline-block;">
                   📱 Track Your Repair
                 </a>
@@ -220,7 +220,7 @@ async function sendEmail(to: string, customerName: string, trackingCode: string,
             
             <div style="background: #333; padding: 20px; text-align: center;">
               <p style="color: white; margin: 0; font-size: 14px;">
-                © 2024 SnapTechFix. Trusted device repair services.
+                © 2024 Mobizilla. Trusted device repair services.
               </p>
             </div>
           </div>

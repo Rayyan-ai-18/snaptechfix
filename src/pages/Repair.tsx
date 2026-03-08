@@ -50,7 +50,7 @@ export default function Repair() {
     return (
       <div ref={formAnchorRef} className="min-h-screen bg-gradient-to-b from-background to-muted/20 py-6 sm:py-8 md:py-12 lg:py-20">
         <Helmet>
-          <title>Device Repair Request | SnapTechFix</title>
+          <title>Device Repair Request | Mobizilla</title>
           <meta name="description" content="Submit your device repair request with our easy multi-step form. Expert repairs for phones, tablets, and laptops." />
         </Helmet>
 
@@ -76,7 +76,7 @@ export default function Repair() {
   return (
     <div className="min-h-screen bg-gradient-to-b from-background to-muted/20 py-6 sm:py-8 md:py-12 lg:py-20">
       <Helmet>
-        <title>Professional Device Repair | SnapTechFix</title>
+        <title>Professional Device Repair | Mobizilla</title>
         <meta name="description" content="Expert repair services for phones, tablets, and laptops. Quick turnaround, quality parts, and affordable prices." />
       </Helmet>
 

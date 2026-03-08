@@ -26,7 +26,7 @@ return [
 
     'sendgrid_api_key' => env('SENDGRID_API_KEY'),
     'sendgrid_from_email' => env('SENDGRID_FROM_EMAIL'),
-    'sendgrid_from_name' => env('SENDGRID_FROM_NAME', 'SnapTechFix'),
+    'sendgrid_from_name' => env('SENDGRID_FROM_NAME', 'Mobizilla'),
 
     /*
     |--------------------------------------------------------------------------

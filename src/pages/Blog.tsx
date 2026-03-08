@@ -4,7 +4,7 @@ export default function Blog() {
   return (
     <div className="min-h-screen py-20">
       <Helmet>
-        <title>Blog - SnapTechFix</title>
+        <title>Blog - Mobizilla</title>
         <meta name="description" content="Latest news, tips, and articles about mobile device care." />
       </Helmet>
 

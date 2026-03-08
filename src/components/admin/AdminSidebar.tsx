@@ -34,7 +34,7 @@ export function AdminSidebar() {
                                     <span className="text-lg font-bold">ST</span>
                                 </div>
                                 <div className="grid flex-1 text-left text-sm leading-tight">
-                                    <span className="truncate font-semibold">SnapTechFix</span>
+                                    <span className="truncate font-semibold">Mobizilla</span>
                                     <span className="truncate text-xs text-muted-foreground">Admin Portal</span>
                                 </div>
                             </a>

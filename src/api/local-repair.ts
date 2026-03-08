@@ -2,7 +2,7 @@
 
 import { BookingsService } from '@/services/bookingsService';
 
-const REPAIRS_STORAGE_KEY = 'snaptechfix_repairs';
+const REPAIRS_STORAGE_KEY = 'mobizilla_repairs';
 const EMAIL_SERVER_URL = import.meta.env.VITE_EMAIL_SERVER_URL || 'http://localhost:5003';
 
 export interface RepairFormData {
@@ -116,7 +116,7 @@ async function sendEmailNotification(data: RepairFormData, trackingCode: string,
         trackingCode,
         deviceInfo,
         estimatedCost,
-        to: data.customer_email || 'snaptechfixindia@gmail.com',
+        to: data.customer_email || 'mobizillaindia@gmail.com',
         customerEmail: data.customer_email,
         customerPhone: data.customer_phone,
         description: data.description,

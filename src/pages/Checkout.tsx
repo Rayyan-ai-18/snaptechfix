@@ -10,7 +10,7 @@ export default function Checkout() {
   return (
     <div className="min-h-screen py-20">
       <Helmet>
-        <title>Shopping Cart - SnapTechFix</title>
+        <title>Shopping Cart - Mobizilla</title>
         <meta name="description" content="Review your cart and proceed to checkout." />
       </Helmet>
 

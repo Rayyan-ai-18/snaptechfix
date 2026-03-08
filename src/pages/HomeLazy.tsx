@@ -199,7 +199,7 @@ const LazyStatsSection = () => {
 };
 
 const LazyWhyChooseSection = () => {
-  const whyChooseTitle = useLazyContentItem('home-why-choose-title', 'Why Choose SnapTechFix?');
+  const whyChooseTitle = useLazyContentItem('home-why-choose-title', 'Why Choose Mobizilla?');
   const whyChooseSubtitle = useLazyContentItem('home-why-choose-subtitle', 'Experience the difference with our modern approach to mobile care.');
 
   return (
@@ -212,7 +212,7 @@ const LazyWhyChooseSection = () => {
               <iframe
                 className="w-full h-full"
                 src="https://www.youtube.com/embed/bE4zoJWuauU?si=os7cFKaru7adn8iC"
-                title="SnapTechFix Video 1"
+                title="Mobizilla Video 1"
                 loading="lazy"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 allowFullScreen
@@ -223,7 +223,7 @@ const LazyWhyChooseSection = () => {
               <iframe
                 className="w-full h-full"
                 src="https://www.youtube.com/embed/GNZ3UcbMuPc"
-                title="SnapTechFix Video 2"
+                title="Mobizilla Video 2"
                 loading="lazy"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 allowFullScreen
@@ -274,7 +274,7 @@ export default function HomeLazy() {
   return (
     <div className="min-h-screen">
       <Helmet>
-        <title>SnapTechFix - Repair, Buy & Sell All Things Mobile</title>
+        <title>Mobizilla - Repair, Buy & Sell All Things Mobile</title>
         <meta name="description" content="AI-assisted diagnostics, genuine parts, and transparent pricing. Your trusted mobile experts." />
       </Helmet>
 

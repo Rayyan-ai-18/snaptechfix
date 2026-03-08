@@ -113,7 +113,7 @@ class UnrestrictedOTPService
             $message = $this->generateMessage($otp, $type);
             
             Log::info("==========================================");
-            Log::info("🎯 SNAPTECHFIX OTP READY!");
+            Log::info("🎯 MOBIZILLA OTP READY!");
             Log::info("📱 Phone: {$phoneNumber}");
             Log::info("🔢 OTP: {$otp}");
             Log::info("📝 Type: {$type}");
@@ -121,7 +121,7 @@ class UnrestrictedOTPService
             Log::info("==========================================");
             
             // Also output to console directly
-            echo "\n🎯 SNAPTECHFIX OTP READY!\n";
+            echo "\n🎯 MOBIZILLA OTP READY!\n";
             echo "📱 Phone: {$phoneNumber}\n";
             echo "🔢 OTP: {$otp}\n";
             echo "📝 Type: {$type}\n";
@@ -168,9 +168,9 @@ class UnrestrictedOTPService
     private function generateMessage($otp, $type)
     {
         if ($type === 'repair') {
-            return "🔧 Your SnapTechFix Repair OTP is: {$otp}. Valid for 5 minutes. Do not share this code.";
+            return "🔧 Your Mobizilla Repair OTP is: {$otp}. Valid for 5 minutes. Do not share this code.";
         } else {
-            return "💰 Your SnapTechFix BuyBack OTP: {$otp}. Valid for 5 minutes. Do not share this code.";
+            return "💰 Your Mobizilla BuyBack OTP: {$otp}. Valid for 5 minutes. Do not share this code.";
         }
     }
 }

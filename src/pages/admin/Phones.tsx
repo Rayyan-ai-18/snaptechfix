@@ -95,7 +95,7 @@ export default function AdminPhones() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-50 to-blue-50">
       <Helmet>
-        <title>Phone Models — Admin | SnapTechFix</title>
+        <title>Phone Models — Admin | Mobizilla</title>
         <meta name="robots" content="noindex" />
       </Helmet>
 

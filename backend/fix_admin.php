@@ -22,7 +22,7 @@ if (!Schema::hasColumn('users', 'is_admin')) {
 
 // Create or update admin user
 $admin = User::updateOrCreate(
-    ['email' => 'admin@snaptechfix.com'],
+    ['email' => 'admin@mobizilla.com'],
     [
         'name' => 'Admin User',
         'password' => Hash::make('admin123'),
@@ -32,7 +32,7 @@ $admin = User::updateOrCreate(
 );
 
 echo "\nAdmin user has been set up!\n";
-echo "Email: admin@snaptechfix.com\n";
+echo "Email: admin@mobizilla.com\n";
 echo "Password: admin123\n\n";
 
 echo "Starting development server...\n";

@@ -38,7 +38,7 @@ export default function CMSDashboard() {
   return (
     <div className="min-h-screen bg-gray-50">
       <Helmet>
-        <title>Admin Dashboard - SnapTechFix CMS</title>
+        <title>Admin Dashboard - Mobizilla CMS</title>
         <meta name="robots" content="noindex" />
       </Helmet>
 
@@ -46,7 +46,7 @@ export default function CMSDashboard() {
       <header className="bg-white shadow-sm border-b">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center py-4">
-            <h1 className="text-xl font-bold text-gray-900">SnapTechFix CMS Dashboard</h1>
+            <h1 className="text-xl font-bold text-gray-900">Mobizilla CMS Dashboard</h1>
             <Button onClick={handleLogout} variant="outline" size="sm">
               <LogOut className="h-4 w-4 mr-2" />
               Logout

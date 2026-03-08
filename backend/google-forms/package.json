@@ -1,5 +1,5 @@
 {
-  "name": "snaptechfix-google-forms-backend",
+  "name": "mobizilla-google-forms-backend",
   "version": "1.0.0",
   "description": "Backend server for Google Forms integration with Google Sheets",
   "main": "server.js",
@@ -25,6 +25,6 @@
     "backend",
     "express"
   ],
-  "author": "SnapTechFix",
+  "author": "Mobizilla",
   "license": "MIT"
 }

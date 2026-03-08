@@ -20,7 +20,7 @@ export async function sendDirectNotifications(data: {
 
   // Send SMS via Twilio
   try {
-    const smsMessage = `🔧 Hi ${data.customer_name}! Your SnapTechFix repair booking for ${data.device_info} is confirmed! Tracking Code: ${data.tracking_code}. Track status: https://snaptechfix.com/track/${data.tracking_code}`
+    const smsMessage = `🔧 Hi ${data.customer_name}! Your Mobizilla repair booking for ${data.device_info} is confirmed! Tracking Code: ${data.tracking_code}. Track status: https://mobizilla.com/track/${data.tracking_code}`
     
     const smsResponse = await fetch(`https://api.twilio.com/2010-04-01/Accounts/${TWILIO_ACCOUNT_SID}/Messages.json`, {
       method: 'POST',
@@ -55,14 +55,14 @@ export async function sendDirectNotifications(data: {
       }],
       from: {
         email: 'rayyanbusinessofficial@gmail.com',
-        name: 'SnapTechFix Support'
+        name: 'Mobizilla Support'
       },
       content: [{
         type: 'text/html',
         value: `
           <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;">
             <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 30px; text-align: center;">
-              <h1 style="color: white; margin: 0;">🔧 SnapTechFix</h1>
+              <h1 style="color: white; margin: 0;">🔧 Mobizilla</h1>
               <p style="color: white; margin: 10px 0 0 0;">Repair Booking Confirmed!</p>
             </div>
             
@@ -80,7 +80,7 @@ export async function sendDirectNotifications(data: {
               </div>
               
               <div style="text-align: center; margin: 30px 0;">
-                <a href="https://snaptechfix.com/track/${data.tracking_code}" 
+                <a href="https://mobizilla.com/track/${data.tracking_code}" 
                    style="background: #667eea; color: white; padding: 12px 24px; text-decoration: none; border-radius: 6px; display: inline-block;">
                   📱 Track Your Repair
                 </a>

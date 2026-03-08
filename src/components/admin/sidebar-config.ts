@@ -229,4 +229,19 @@ export const sidebarConfig: SidebarGroup[] = [
             },
         ],
     },
+    {
+        title: "Training",
+        items: [
+            {
+                title: "Courses",
+                url: "/admin/training/courses",
+                icon: Briefcase,
+            },
+            {
+                title: "Training Videos",
+                url: "/admin/training/videos",
+                icon: Video,
+            },
+        ],
+    },
 ];

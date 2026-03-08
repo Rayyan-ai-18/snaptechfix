@@ -28,17 +28,17 @@ export default function AboutUsPage() {
                 setDescription(saved);
             } else {
                 // Default content with HTML formatting
-                setDescription(`<h2>About SnapTechFix</h2>
-<p>SnapTechFix is your trusted partner for all device repair needs. With years of experience and certified technicians, we provide quality service you can rely on.</p>
+                setDescription(`<h2>About Mobizilla</h2>
+<p>Mobizilla is your trusted partner for all device repair needs. With years of experience and certified technicians, we provide quality service you can rely on.</p>
 
-<p>At <strong>SnapTechFix</strong>, we believe in transforming the mobile experience for everyone. Since our inception, we've been at the forefront of <em>mobile repair</em>, <em>device refurbishing</em>, and <em>mobile accessory solutions</em>, offering high-quality services at affordable prices.</p>
+<p>At <strong>Mobizilla</strong>, we believe in transforming the mobile experience for everyone. Since our inception, we've been at the forefront of <em>mobile repair</em>, <em>device refurbishing</em>, and <em>mobile accessory solutions</em>, offering high-quality services at affordable prices.</p>
 
-<h3>Why Choose SnapTechFix?</h3>
+<h3>Why Choose Mobizilla?</h3>
 
 <ul>
   <li><strong>Expert Mobile Repair Services</strong><br>Our certified technicians specialize in all major brands, including Apple, Samsung, Xiaomi, Oppo, Vivo, and more. We use premium parts and cutting-edge machines to ensure every repair meets the highest standards.</li>
   
-  <li><strong>Buy, Sell &amp; Exchange Phones</strong><br>Looking to upgrade your phone or sell your old one? SnapTechFix offers honest device evaluations and competitive pricing so you get the best value.</li>
+  <li><strong>Buy, Sell &amp; Exchange Phones</strong><br>Looking to upgrade your phone or sell your old one? Mobizilla offers honest device evaluations and competitive pricing so you get the best value.</li>
   
   <li><strong>Advanced Repair Lab</strong><br>Our lab is fully equipped with dust-free zones, laser machines, CNC glass cutting, and flex bonding tools to handle even the most complex repairs.</li>
 </ul>
