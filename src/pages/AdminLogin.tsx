@@ -6,6 +6,7 @@ import { Navigate, useNavigate } from "react-router-dom";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Lock, Shield, User } from "lucide-react";
 import { Helmet } from 'react-helmet-async';
+import { useWordPressAuth } from '@/contexts/WordPressAuthContext';
 
 export default function AdminLogin() {
   const [email, setEmail] = useState("");
@@ -13,6 +14,7 @@ export default function AdminLogin() {
   const [error, setError] = useState<string | null>(null);
   const [loading, setLoading] = useState(false);
   const navigate = useNavigate();
+  const { loginAdmin } = useWordPressAuth();
 
   // Check if already logged in - only check once on mount
   const [isLoggedIn] = useState(() => {
@@ -44,6 +46,9 @@ export default function AdminLogin() {
         // Create a simple token for session validation
         const token = btoa(`${email}:${Date.now()}`);
         localStorage.setItem('adminToken', token);
+        
+        // Update context state
+        loginAdmin(email);
         
         // Small delay then redirect
         setTimeout(() => {

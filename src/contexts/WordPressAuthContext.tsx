@@ -6,6 +6,7 @@ interface AuthContextType {
   isLoading: boolean;
   user: any;
   login: (username: string, password: string) => Promise<void>;
+  loginAdmin: (email: string) => void;
   logout: () => void;
   error: string | null;
 }
@@ -78,6 +79,11 @@ export function WordPressAuthProvider({ children }: { children: ReactNode }) {
     }
   };
 
+  const loginAdmin = (email: string) => {
+    setIsAuthenticated(true);
+    setUser({ name: 'Admin', email: email, avatar_url: '' });
+  };
+
   const logout = () => {
     localStorage.removeItem('wpToken');
     localStorage.removeItem('wpUser');
@@ -96,6 +102,7 @@ export function WordPressAuthProvider({ children }: { children: ReactNode }) {
         isLoading,
         user,
         login,
+        loginAdmin,
         logout,
         error,
       }}
